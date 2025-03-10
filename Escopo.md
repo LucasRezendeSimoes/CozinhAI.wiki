@@ -1,12 +1,10 @@
 - HU01 - Como interessado em culinária, eu quero encontrar receitas que contém ingredientes que já possuo, para cozinhar.
   - Dado: Usuário está logado e já informou o que possui em casa (Ingredientes e utensílios)
   - Quando: Clicar na aba de pesquisa de receitas (Por categorias ou não)
-  - Então:
   - Fluxo normal: O sistema apresenta receitas capazes de serem feitas com os ingredientes e utensílios do usuário
 
   - Dado: Usuário está logado e já informou o que possui em casa (Ingredientes e utensílios)
   - Quando: Clicar na aba de pesquisa de receitas (Por categorias ou não)
-  - Então:
   - Exceção: O usuário não possui ingredientes ou utensílios correspondentes a nenhuma receita, ou nenhuma que lhe interesse. Neste caso, o app sugere receitas aproximadas e indica os itens faltantes para o usuário obter
 
 - HU02 - Como uma pessoa acima do peso, eu quero encontrar por uma receita que possua peito de frango como ingrediente, para encontrar receitas que me auxiliarão a perder peso.
