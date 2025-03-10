@@ -4,10 +4,10 @@ Canvas
 
 ## Integrantes
 - Product Owner:
-  - Murilo Darce Borges Silva | RA: 24.122.
+  - Murilo Darce Borges Silva | RA: 24.122.031-8
 
 - Gestor:
-  - Rodrigo Simões Ruy | RA: 24.122.
+  - Rodrigo Simões Ruy | RA: 24.122.092-0
 
 - Desenvoldedores:
   - Fernando Milani Venerando | RA: 24.122.063-1
