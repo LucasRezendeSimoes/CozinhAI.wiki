@@ -12,22 +12,22 @@
 ### HU02
 - HU02 - Como uma pessoa acima do peso, eu quero encontrar por uma receita que possua peito de frango como ingrediente, para encontrar receitas que me auxiliarão a perder peso.
   - Fluxo normal:
-    - Dado: Usuário está logado e já informou o que possui em casa (Ingredientes e utensílios).
+    - Dado: Usuário está logado e já informou o que possui em casa (Ingredientes). *
     - Quando: Clicar na aba de pesquisa de receitas na categoria Fitness.
     - Então: O sistema apresenta receitas capazes de serem feitas com os ingredientes e utensílios do usuário que auxiliem na sua meta de reduzir peso de forma saudável.
   - Exceção:
-    - Dado: Usuário está logado e já informou o que possui em casa (Ingredientes e utensílios).
+    - Dado: Usuário está logado e já informou o que possui em casa (Ingredientes). *
     - Quando: Clicar na aba de pesquisa de receitas na categoria Fitness.
-    - Então: O usuário não possui ingredientes ou utensílios correspondentes a nenhuma receita, ou nenhuma que lhe interesse. Neste caso, o app sugere receitas aproximadas e indica os itens faltantes para o usuário obter.
+    - Então: O usuário não possui ingredientes ou utensílios correspondentes a nenhuma receita, ou nenhuma que lhe interesse. Neste caso, o app sugere receitas aproximadas e indica os itens faltantes para o usuário obter. *
 
 ### HU03
 - HU03 - Como uma Pessoas com restrições ou preferências alimentares, eu quero visualizar as receitas que se adequam as minhas preferências alimentares, para saber quais ingredientes comprar.  
   - Fluxo normal:
-    - Dado que a pessoa esteja logada e já informou as restrições e preferências.
+    - Dado que a pessoa esteja logada e já informou as restrições e preferências. *
     - Quando a pessoa inserir os ingredientes que possui e pesquisar por receitas.
     - Então o aplicativo mostrará as receitas que possuem tais ingredientes e que se adequem às preferências e restrições.
   - Exceção:
-    - Dado que a pessoa esteja logada, informou as restrições e preferências, mas não exista nenhuma receita que se adeque às preferências ou ingredientes disponíveis.
+    - Dado que a pessoa esteja logada, informou as restrições e preferências, mas não exista nenhuma receita que se adeque às preferências ou ingredientes disponíveis. *
     - Quando a pessoa pesquisar por receitas.
     - Então o aplicativo mostrará receitas semelhantes que possuam ingredientes além dos citados.
 
@@ -51,4 +51,4 @@
   - Exceção:
     - Dado que a pessoa não tenha informado a quantidade mínima de ingredientes.
     - Quando a pessoa clicar no botão referente à lista de compras.
-    - Então o aplicativo mostrará a lista de compras junto a uma mensagem alertando o usuário que o mesmo não adicionou nenhum ingrediente.
+    - O aplicativo mostrará uma mensagem alertando o usuário que o mesmo não adicionou nenhum ingrediente.
