@@ -1,5 +1,7 @@
-Canvas
-![image](https://github.com/user-attachments/assets/9e8537fe-7318-4797-a2a0-1ee0192ba964)
+# CozinhaAI  
+![image](https://github.com/user-attachments/assets/6134569d-8597-4e50-8b2e-2a98651e6c4b)
+
+## Resumo  
 
 ## Integrantes
 
