@@ -3,7 +3,6 @@
   - Dado: Usuário está logado e informou ingredientes suficientes para algumas receitas.
   - Quando: Clicar na aba de pesquisa de receitas.
   - Fluxo normal: O sistema apresenta receitas capazes de serem feitas com os ingredientes informados.
-
   - Dado: Usuário está logado e informou ingredientes insuficientes para qualquer receita.
   - Quando: Clicar na aba de pesquisa de receitas .
   - Exceção: O sistema apresenta sugestões de receitas que utilizam o mínimo de ingredientes que o usuário não possui.
