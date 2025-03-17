@@ -42,13 +42,13 @@
 ### HU04
 - HU04 - Como uma Pessoas com restrições ou preferências alimentares, eu quero visualizar as receitas que se adequam as minhas preferências alimentares, para saber quais ingredientes comprar.  
   - Fluxo normal:
-    - Dado que a pessoa esteja logada, já informou as restrições e preferências.
+    - Dado que a pessoa esteja logada e já informou as restrições e preferências.
     - Quando a pessoa inserir os ingredientes que possui e pesquisar por receitas.
     - Então o aplicativo mostrará as receitas que possuem tais ingredientes e que se adequem às preferências e restrições.
   - Exceção:
-    - Dado que a pessoa esteja logada, mas não informou as restrições e preferências.
-    - Quando a pessoa inserir os ingredientes que possui e pesquisar por receitas.
-    - Então o aplicativo mostrará as receitas que possuem tais ingredientes, sem filtrar os resultados.
+    - Dado que a pessoa esteja logada, informou as restrições e preferências, mas não exista nenhuma receita que se adeque às preferências ou ingredientes disponíveis.
+    - Quando a pessoa pesquisar por receitas.
+    - Então o aplicativo mostrará receitas semelhantes que possuam ingredientes além dos citados.
 
 ### HU05
 - HU05 - Como um chefe de cozinha, eu quero encontrar uma receita baseada no tipo de culinária do meu restaurante, para adicionar novos pratos ao cardápio.  
