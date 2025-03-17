@@ -7,5 +7,5 @@
 - 5.Envie o link do repositório do seu projeto (Git hub - WIKI) 
 
 
-Itens de configuração: coisas que mudamos e progredimos ao decorrer do desenvolvimento do projeto, tipo o canvas, o próprio github, etc
-https://docs.google.com/document/d/1zDgglVIc_shtjJzbQMDybtOpuhHzq3px/edit
+Itens de configuração: coisas que mudamos e progredimos ao decorrer do desenvolvimento do projeto, tipo o canvas, o próprio github, etc  
+Documento Final: https://docs.google.com/document/d/1zDgglVIc_shtjJzbQMDybtOpuhHzq3px/edit
