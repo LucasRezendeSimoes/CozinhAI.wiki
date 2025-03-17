@@ -6,7 +6,7 @@
 
   - Dado: Usuário está logado e informou ingredientes insuficientes para qualquer receita.
   - Quando: Clicar na aba de pesquisa de receitas .
-  - Exceção: O sistema sugere receitas aproximadas e indica os itens faltantes para o usuário obter.
+  - Exceção: O sistema apresenta sugestões de receitas que utilizam o mínimo de ingredientes que o usuário não possui.
 
 ### HU02
 - HU02 - Como uma pessoa acima do peso, eu quero encontrar por uma receita que possua peito de frango como ingrediente, para encontrar receitas que me auxiliarão a perder peso.
