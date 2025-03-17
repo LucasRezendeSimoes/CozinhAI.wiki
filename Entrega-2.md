@@ -8,5 +8,5 @@
 
 
 Itens de configuração: coisas que mudamos e progredimos ao decorrer do desenvolvimento do projeto, tipo o canvas, o próprio github, etc  
-As Is/To Be: https://drive.google.com/file/d/1sl1kdJhoJCRY-mcKWz_bmJ9-z_4tOWPw/view?usp=sharing
+As Is/To Be: https://drive.google.com/file/d/1sl1kdJhoJCRY-mcKWz_bmJ9-z_4tOWPw/view?usp=sharing  
 Documento Final: https://docs.google.com/document/d/1zDgglVIc_shtjJzbQMDybtOpuhHzq3px/edit  
