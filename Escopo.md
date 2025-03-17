@@ -51,4 +51,12 @@
     - Então o aplicativo mostrará receitas semelhantes que possuam ingredientes além dos citados.
 
 ### HU05
-- HU05 - Como um chefe de cozinha, eu quero encontrar uma receita baseada no tipo de culinária do meu restaurante, para adicionar novos pratos ao cardápio.  
+- HU05 - Como um chefe de cozinha, eu quero encontrar uma receita baseada no tipo de culinária do meu restaurante, para adicionar novos pratos ao cardápio.
+  - Fluxo normal:
+    - Dado: Usuário está logado e informou ingredientes suficientes para algumas receitas.
+    - Quando: Clicar na aba de pesquisa de receitas no tópico desejado (Ex: comida mexicana).
+    - Então: O sistema apresenta receitas do tópico capazes de serem feitas com os ingredientes informados.
+  - Exceção:
+    - Dado: Usuário está logado e informou ingredientes insuficientes para qualquer receita.
+    - Quando: Clicar na aba de pesquisa de receitas no tópico desejado (Ex: comida mexicana).
+    - Então: O sistema apresenta sugestões de receitas do tópico que utilizam o mínimo de ingredientes que o usuário não possui.
