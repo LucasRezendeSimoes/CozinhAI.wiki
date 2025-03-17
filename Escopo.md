@@ -1,20 +1,24 @@
 ### HU01
 - HU01 - Como interessado em culinária, eu quero encontrar receitas que contém ingredientes que já possuo, para cozinhar.
-  - Dado: Usuário está logado e informou ingredientes suficientes para algumas receitas.
-  - Quando: Clicar na aba de pesquisa de receitas.
-  - Fluxo normal: O sistema apresenta receitas capazes de serem feitas com os ingredientes informados.
-  - Dado: Usuário está logado e informou ingredientes insuficientes para qualquer receita.
-  - Quando: Clicar na aba de pesquisa de receitas .
-  - Exceção: O sistema apresenta sugestões de receitas que utilizam o mínimo de ingredientes que o usuário não possui.
+  - Fluxo normal:
+    - Dado: Usuário está logado e informou ingredientes suficientes para algumas receitas.
+    - Quando: Clicar na aba de pesquisa de receitas.
+    - Então: O sistema apresenta receitas capazes de serem feitas com os ingredientes informados.
+  - Exceção:
+    - Dado: Usuário está logado e informou ingredientes insuficientes para qualquer receita.
+    - Quando: Clicar na aba de pesquisa de receitas .
+    - Então: O sistema apresenta sugestões de receitas que utilizam o mínimo de ingredientes que o usuário não possui.
 
 ### HU02
 - HU02 - Como uma pessoa acima do peso, eu quero encontrar por uma receita que possua peito de frango como ingrediente, para encontrar receitas que me auxiliarão a perder peso.
-  - Dado: Usuário está logado e já informou o que possui em casa (Ingredientes e utensílios).
-  - Quando: Clicar na aba de pesquisa de receitas na categoria Fitness.
-  - Fluxo normal: O sistema apresenta receitas capazes de serem feitas com os ingredientes e utensílios do usuário que auxiliem na sua meta de reduzir peso de forma saudável.
-  - Dado: Usuário está logado e já informou o que possui em casa (Ingredientes e utensílios).
-  - Quando: Clicar na aba de pesquisa de receitas na categoria Fitness.
-  - Exceção: O usuário não possui ingredientes ou utensílios correspondentes a nenhuma receita, ou nenhuma que lhe interesse. Neste caso, o app sugere receitas aproximadas e indica os itens faltantes para o usuário obter.
+  - Fluxo normal:
+    - Dado: Usuário está logado e já informou o que possui em casa (Ingredientes e utensílios).
+    - Quando: Clicar na aba de pesquisa de receitas na categoria Fitness.
+    - Então: O sistema apresenta receitas capazes de serem feitas com os ingredientes e utensílios do usuário que auxiliem na sua meta de reduzir peso de forma saudável.
+  - Exceção:
+    - Dado: Usuário está logado e já informou o que possui em casa (Ingredientes e utensílios).
+    - Quando: Clicar na aba de pesquisa de receitas na categoria Fitness.
+    - Então: O usuário não possui ingredientes ou utensílios correspondentes a nenhuma receita, ou nenhuma que lhe interesse. Neste caso, o app sugere receitas aproximadas e indica os itens faltantes para o usuário obter.
 
 - Dado: Usuário está logado e informou ingredientes suficientes para algumas receitas.
   - Quando: Clicar na aba de pesquisa de receitas.
