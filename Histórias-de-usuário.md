@@ -3,11 +3,11 @@
   - Fluxo normal:
     - Dado: Usuário informou ingredientes suficientes para algumas receitas.
     - Quando: Clicar na aba de pesquisa de receitas.
-    - Então: O sistema apresenta receitas capazes de serem feitas com os ingredientes informados.
+    - Então: O sistema apresenta receitas capazes de serem feitas com os ingredientes registrados.
   - Exceção:
     - Dado: Usuário informou ingredientes insuficientes para qualquer receita.
     - Quando: Clicar na aba de pesquisa de receitas .
-    - Então: O sistema apresenta sugestões de receitas que utilizam o mínimo de ingredientes que o usuário não possui.
+    - Então: O sistema apresenta sugestões de receitas que utilizam o mínimo de ingredientes que o usuário não registrou.
 
 ### HU02
 - HU02 - Como uma pessoa acima do peso, eu quero encontrar por uma receita que possua peito de frango como ingrediente, para encontrar receitas que me auxiliarão a perder peso.
