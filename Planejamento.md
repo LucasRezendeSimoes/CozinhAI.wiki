@@ -3,24 +3,24 @@
 # Estimativas de complexidade  
 UC01 - Registrar Ingredientes:  
 Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
-Regras de negócio:  
+Regras de negócio: RN1: O usuário pode registrar os próprios ingredientes  
 Entidades:  Ingredientes Registrados, Ingredientes  
 Tipos de Manipulação:  Ler os ingredientes registrados, Atualizar Ingredientes Registrados, Criar Ingredientes Registrados  
 
 UC02 - Procurar Receitas:  
 Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
-Regras de negócio:  
+Regras de negócio: RN2: Apenas receitas presentes no banco de dados serão recomendadas.  
 Entidades:  Ingredientes Registrados, Receitas  
 Tipos de Manipulação:  Ler Receitas, Atualizar Ingredientes Registrados  
 
 UC03 - Criar lista de compras:  
 Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
-Regras de negócio:  
+Regras de negócio: RN3: O usuário pode criar uma lista de compras com ingredientes que não estão cadastrados.  
 Entidades:  Ingredientes Registrados, Lista de Compras, Ingredientes  
 Tipos de Manipulação:  Ler Lista de Compras, Atualizar Lista de Compras, Criar Lista de Compras, Atualizar Ingredientes Registrados  
 
 | UC   | Tipos de interação | Regras de negócio | Entidades | Tipos de manipulação | Total PNAs | Coeficiente | PA | DA | PUC |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| UC01: Registrar Ingredientes | 3+2 | Neg  | 2  | 3  | PNA  | 1 | PA | 18 | PUC |
-| UC02: Procurar Receitas | 3+2 | Neg  | 2  | 3  | PNA    | 1 | PA | 18 | PUC |
-| UC03: Criar lista de compras | 3+2 | Neg  | 3  | 3  | PNA  | 1 | PA | 18 | PUC |
+| UC01: Registrar Ingredientes | 3+2 | 1  | 2  | 3  | PNA  | 1 | PA | 18 | PUC |
+| UC02: Procurar Receitas | 3+2 | 1  | 2  | 3  | PNA    | 1 | PA | 18 | PUC |
+| UC03: Criar lista de compras | 3+2 | 1  | 2  | 3  | PNA  | 1 | PA | 18 | PUC |
