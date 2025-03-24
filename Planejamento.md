@@ -21,6 +21,8 @@ Tipos de Manipulação:  Ler Lista de Compras, Atualizar Lista de Compras, Criar
 
 | UC   | Tipos de interação | Regras de negócio | Entidades | Tipos de manipulação | Total PNAs | Coeficiente | PA | DA | PUC |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| UC01: Registrar Ingredientes | 3+2 | 1  | 2  | 3  | 11  | 1 | 11 | 18 | PUC |
-| UC02: Procurar Receitas | 3+2 | 1  | 3  | 3  | 12 | 1 | 12 | 18 | PUC |
-| UC03: Criar lista de compras | 3+2 | 1  | 2  | 3  | 11 | 1 | 11 | 18 | PUC |
+| UC01: Registrar Ingredientes | 3+2 | 1  | 2  | 3  | 11  | 1 | 11 | 18 | 5.5 |
+| UC02: Procurar Receitas | 3+2 | 1  | 3  | 3  | 12 | 1 | 12 | 18 | 6 |
+| UC03: Criar lista de compras | 3+2 | 1  | 2  | 3  | 11 | 1 | 11 | 18 | 5.5 |  
+
+Total: 17 PUCS, 340 horas a R$70,00/h, 42.5 dias trabalhados, R$23.800,00 em custos
