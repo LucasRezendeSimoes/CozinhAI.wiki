@@ -1,8 +1,26 @@
 # Plano de Gestão de Configuração de Software (GCS)
 ![image](https://github.com/user-attachments/assets/3083d524-d99d-4394-9cf5-c8e0d6c989e1)
 # Estimativas de complexidade  
+UC01:  
+Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)
+Regras de negócio:  
+Entidades:  Ingredientes Registrados, Ingredientes
+Tipos de Manipulação:  Ler os ingredientes registrados, Atualizar Ingredientes Registrados, Criar Ingredientes Registrados
+
+UC02:  
+Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)
+Regras de negócio:  
+Entidades:  Ingredientes Registrados, Receitas
+Tipos de Manipulação:  Ler Receitas, Atualizar Ingredientes Registrados
+
+UC03:  
+Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)
+Regras de negócio:  
+Entidades:  Ingredientes Registrados, Lista de Compras, Ingredientes
+Tipos de Manipulação:  Ler Lista de Compras, Atualizar Lista de Compras, Criar Lista de Compras, Atualizar Ingredientes Registrados
+
 | UC   | Tipos de interação | Regras de negócio | Entidades | Tipos de manipulação | Total PNAs | Coeficiente | PA | DA | PUC |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| UC01: Registrar Ingredientes | 3+2 | 2  | 2  | 3  | PNA  | 1 | PA | 18 | PUC |
-| UC02: Procurar Receitas | 3+2 | 2  | 2  | 3  | PNA    | 1 | PA | 18 | PUC |
-| UC03: Criar lista de compras | 3+2 | 2  | 2  | 3  | PNA  | 1 | PA | 18 | PUC |
+| UC01: Registrar Ingredientes | 3+2 | Neg  | 2  | 3  | PNA  | 1 | PA | 18 | PUC |
+| UC02: Procurar Receitas | 3+2 | Neg  | 2  | 3  | PNA    | 1 | PA | 18 | PUC |
+| UC03: Criar lista de compras | 3+2 | Neg  | 3  | 3  | PNA  | 1 | PA | 18 | PUC |
