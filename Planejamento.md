@@ -3,6 +3,6 @@
 # Estimativas de complexidade  
 | UC   | Tipos de interação | Regras de negócio | Entidades | Tipos de manipulação | Total PNAs | Coeficiente | PA | DA | PUC |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| UC01: Registrar Ingredientes | 3+2 | 2  | 2  | Content Cell  | Content Cell  | Coe | PA | DA | PUC |
-| UC02: Procurar Receitas | 3+2 | 2  | 2  | Content Cell  | Content Cell    | Coe | PA | DA | PUC |
-| UC03: Criar lista de compras | 3+2 | 2  | 2  | Content Cell  | Content Cell  | Coe | PA | DA | PUC |
+| UC01: Registrar Ingredientes | 3+2 | 2  | 2  | Manip  | PNA  | 1 | PA | 18 | PUC |
+| UC02: Procurar Receitas | 3+2 | 2  | 2  | Manip  | PNA    | 1 | PA | 18 | PUC |
+| UC03: Criar lista de compras | 3+2 | 2  | 2  | Manip  | PNA  | 1 | PA | 18 | PUC |
