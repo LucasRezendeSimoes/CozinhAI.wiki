@@ -21,6 +21,6 @@ Tipos de Manipulação:  Ler Lista de Compras, Atualizar Lista de Compras, Criar
 
 | UC   | Tipos de interação | Regras de negócio | Entidades | Tipos de manipulação | Total PNAs | Coeficiente | PA | DA | PUC |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| UC01: Registrar Ingredientes | 3+2 | 1  | 2  | 3  | PNA  | 1 | PA | 18 | PUC |
-| UC02: Procurar Receitas | 3+2 | 1  | 2  | 3  | PNA    | 1 | PA | 18 | PUC |
-| UC03: Criar lista de compras | 3+2 | 1  | 2  | 3  | PNA  | 1 | PA | 18 | PUC |
+| UC01: Registrar Ingredientes | 3+2 | 1  | 2  | 3  | 11  | 1 | 11 | 18 | PUC |
+| UC02: Procurar Receitas | 3+2 | 1  | 2  | 3  | 11 | 1 | 11 | 18 | PUC |
+| UC03: Criar lista de compras | 3+2 | 1  | 2  | 3  | 11 | 1 | 11 | 18 | PUC |
