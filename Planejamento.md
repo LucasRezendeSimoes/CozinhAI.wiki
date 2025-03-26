@@ -4,7 +4,7 @@
 UC01 - Registrar Ingredientes:  
 Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
 Regras de negócio: RN01: O usuário pode registrar os próprios ingredientes  
-RN04: O usuário deve escanear um código de barras para registrar um ingrediente pela câmera
+RN04: O usuário deve escanear um código de barras para registrar um ingrediente pela câmera  
 Entidades:  Ingredientes Registrados, Ingredientes  
 Tipos de Manipulação:  Ler os ingredientes registrados, Atualizar Ingredientes Registrados, Criar Ingredientes Registrados  
 
