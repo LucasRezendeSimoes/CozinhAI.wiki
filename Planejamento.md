@@ -3,26 +3,27 @@
 # Estimativas de complexidade  
 UC01 - Registrar Ingredientes:  
 Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
-Regras de negócio: RN1: O usuário pode registrar os próprios ingredientes  
+Regras de negócio: RN01: O usuário pode registrar os próprios ingredientes  
+RN04: O usuário deve escanear um código de barras para registrar um ingrediente pela câmera
 Entidades:  Ingredientes Registrados, Ingredientes  
 Tipos de Manipulação:  Ler os ingredientes registrados, Atualizar Ingredientes Registrados, Criar Ingredientes Registrados  
 
 UC02 - Procurar Receitas:  
 Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
-Regras de negócio: RN2: Apenas receitas presentes no banco de dados serão recomendadas.  
+Regras de negócio: RN02: Apenas receitas presentes no banco de dados serão recomendadas.  
 Entidades:  Ingredientes, Categorias, Ingredientes Registrados, Receitas  
 Tipos de Manipulação:  Ler Receitas, Atualizar Ingredientes Registrados  
 
 UC03 - Criar lista de compras:  
 Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
-Regras de negócio: RN3: O usuário pode criar uma lista de compras com ingredientes que não estão cadastrados.  
+Regras de negócio: RN03: O usuário pode criar uma lista de compras com ingredientes que não estão cadastrados.  
 Entidades:  Ingredientes Registrados, Lista de Compras, Ingredientes  
 Tipos de Manipulação:  Ler Lista de Compras, Atualizar Lista de Compras, Criar Lista de Compras, Atualizar Ingredientes Registrados  
 
 | UC   | Tipos de interação | Regras de negócio | Entidades | Tipos de manipulação | Total PNAs | Coeficiente | PA | DA | PUC |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| UC01: Registrar Ingredientes | 3+2 | 1  | 2  | 3  | 11  | 1 | 11 | 18 | 5.5 |
+| UC01: Registrar Ingredientes | 3+2 | 2  | 2  | 3  | 12  | 1 | 12 | 18 | 6 |
 | UC02: Procurar Receitas | 3+2 | 1  | 3  | 3  | 12 | 1 | 12 | 18 | 6 |
 | UC03: Criar lista de compras | 3+2 | 1  | 2  | 3  | 11 | 1 | 11 | 18 | 5.5 |  
 
-Total: 17 PUCS, 340 horas a R$70,00/h, 42.5 dias trabalhados, R$23.800,00 em custos
+Total: 18 PUCS, 360 horas a R$70,00/h, 45 dias trabalhados, R$25.200,00 em custos
