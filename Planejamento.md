@@ -11,7 +11,7 @@ Tipos de Manipulação:  Ler os ingredientes registrados, Atualizar Ingredientes
 UC02 - Procurar Receitas:  
 Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
 Regras de negócio: RN02: Apenas receitas presentes no banco de dados serão recomendadas.  
-Entidades:  Ingredientes, Categorias, Ingredientes Registrados, Receitas  
+Entidades:  Ingredientes Selecionados, Categorias Selecionadas, Ingredientes Registrados, Receitas  
 Tipos de Manipulação:  Ler Receitas, Atualizar Ingredientes Registrados  
 
 UC03 - Criar lista de compras:  
