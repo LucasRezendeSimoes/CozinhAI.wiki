@@ -27,3 +27,31 @@ Tipos de Manipulação:  Ler Lista de Compras, Atualizar Lista de Compras, Criar
 | UC03: Criar lista de compras | 3+2 | 1  | 2  | 3  | 11 | 1 | 11 | 18 | 5.5 |  
 
 Total: 17.5 PUCS, 350 horas a R$70,00/h, 43.75 dias trabalhados, R$24.500,00 em custos
+
+# Estimativa de riscos
+
+|  `Riscos`  | Impacto | Probabilidade | Importância |
+|------------|---------|---------------| ----------- |
+| `Risco 1`  |  |  |  |
+| `Risco 2`  |  |  |  |
+| `Risco 3`  |  |  |  |
+| `Risco 4`  |  |  |  |
+| `Risco 5`  |  |  |  |
+| `Risco 6`  |  |  |  |
+| `Risco 7`  |  |  |  |
+| `Risco 8`  |  |  |  |
+| `Risco 9`  |  |  |  |
+
+# Ações de Mitigação e contingência
+
+|  `Riscos`  | Probabilidade | Impacto | 
+|------------|---------------|---------|
+| `Risco 1`  |  |  |
+| `Risco 2`  |  |  |
+| `Risco 3`  |  |  |
+| `Risco 4`  |  |  |
+| `Risco 5`  |  |  |
+| `Risco 6`  |  |  |
+| `Risco 7`  |  |  |
+| `Risco 8`  |  |  |
+| `Risco 9`  |  |  |
