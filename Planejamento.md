@@ -39,7 +39,7 @@ Total: 17.5 PUCS, 350 horas a R$70,00/h, 43.75 dias trabalhados, R$24.500,00 em 
 * Risco 5 - Membros da equipe podem precisar de treino.
 * Risco 6 - Possível sobrecarga de servidores/API.
 
-###Pessoa
+### Pessoa
 * Risco 7 - Pode haver alterações no número de membros.
 * Risco 8 - Membros podem ficar temporariamente indisponíveis.
 * Risco 9 - Pouco interesse.
@@ -68,16 +68,16 @@ Alto Alto
 | `Risco 8`  |  |  |  |
 | `Risco 9`  |  |  |  |
 
-# Ações de Mitigação e contingência
+### Ações de Mitigação e contingência
 
 |  `Riscos`  | Probabilidade | Impacto | Contingência |
 |------------|---------------|---------| ------------ |
 | `Risco 1`  | Membros do grupo determinarão os sites dos quais receitas serão retiradas | Aceita | Usuários podem reportar receitas imprecisas |
 | `Risco 2`  | Aceita | Paralisar o webscraping em páginas recém atualizadas | Utilização de versões antigas das páginas |
-| `Risco 3`  |  |  |  |
-| `Risco 4`  |  |  |  |
-| `Risco 5`  |  |  |  |
-| `Risco 6`  |  |  |  |
-| `Risco 7`  |  |  |  |
-| `Risco 8`  |  |  |  |
-| `Risco 9`  |  |  |  |
+| `Risco 3`  | Boa documentação | Boa documentação | Aceita |
+| `Risco 4`  | Aceita | Utilizar versões LTS(Long Term Support) dos softwares | Retrabalhar as partes afetadas |
+| `Risco 5`  | Ter profissionais capacitados | Aceita | Treinar os membros |
+| `Risco 6`  | Utilizar algoritmos eficientes nos servidores/API | Implementar servidores escaláveis para o banco de dados/API | Aceita |
+| `Risco 7`  | Aceita | Membros multifuncionais | Remanejar tarefas |
+| `Risco 8`  | Aceita | Membros multifuncionais | Aceita |
+| `Risco 9`  | Marketing | Coletar feedback dos usuários | Aceita |
