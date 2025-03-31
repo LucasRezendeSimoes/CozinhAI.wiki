@@ -43,7 +43,19 @@ Total: 17.5 PUCS, 350 horas a R$70,00/h, 43.75 dias trabalhados, R$24.500,00 em 
 * Risco 7 - Pode haver alterações no número de membros.
 * Risco 8 - Membros podem ficar temporariamente indisponíveis.
 * Risco 9 - Pouco interesse.
-
+  
+Alto Baixo  
+Médio Baixo  
+Médio Médio  
+  
+Alto Baixo  
+Alto Baixo  
+Alto Baixo  
+  
+Médio Alto  
+Alto Médio  
+Alto Alto  
+  
 |  `Riscos`  | Impacto | Probabilidade | Importância |
 |------------|---------|---------------| ----------- |
 | `Risco 1`  |  |  |  |
