@@ -58,14 +58,14 @@ Total: 17.5 PUCS, 350 horas a R$70,00/h, 43.75 dias trabalhados, R$24.500,00 em 
 
 # Ações de Mitigação e contingência
 
-|  `Riscos`  | Probabilidade | Impacto | 
-|------------|---------------|---------|
-| `Risco 1`  |  |  |
-| `Risco 2`  |  |  |
-| `Risco 3`  |  |  |
-| `Risco 4`  |  |  |
-| `Risco 5`  |  |  |
-| `Risco 6`  |  |  |
-| `Risco 7`  |  |  |
-| `Risco 8`  |  |  |
-| `Risco 9`  |  |  |
+|  `Riscos`  | Probabilidade | Impacto | Contingência |
+|------------|---------------|---------| ------------ |
+| `Risco 1`  | Membros do grupo determinarão os sites dos quais receitas serão retiradas | Aceita | Usuários podem reportar receitas imprecisas |
+| `Risco 2`  | Aceita | Paralisar o webscraping em páginas recém atualizadas | Utilização de versões antigas das páginas |
+| `Risco 3`  |  |  |  |
+| `Risco 4`  |  |  |  |
+| `Risco 5`  |  |  |  |
+| `Risco 6`  |  |  |  |
+| `Risco 7`  |  |  |  |
+| `Risco 8`  |  |  |  |
+| `Risco 9`  |  |  |  |
