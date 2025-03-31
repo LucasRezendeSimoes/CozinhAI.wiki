@@ -29,6 +29,20 @@ Tipos de Manipulação:  Ler Lista de Compras, Atualizar Lista de Compras, Criar
 Total: 17.5 PUCS, 350 horas a R$70,00/h, 43.75 dias trabalhados, R$24.500,00 em custos
 
 # Estimativa de riscos
+### Projeto
+* Risco 1 - Receitas imprecisas/incompletas/incorretas.
+* Risco 2 - Atualizações em sites de receita, implementando medidas anti web scraping, necessitando retrabalho para adquirir novas receitas.
+* Risco 3 - Possível demora no desenvolvimento da função de procura.
+
+### Tecnologia
+* Risco 4 - Atualizações/deprecações nas ferramentas e/ou bibliotecas podem causar retrabalho.
+* Risco 5 - Membros da equipe podem precisar de treino.
+* Risco 6 - Possível sobrecarga de servidores/API.
+
+###Pessoa
+* Risco 7 - Pode haver alterações no número de membros.
+* Risco 8 - Membros podem ficar temporariamente indisponíveis.
+* Risco 9 - Pouco interesse.
 
 |  `Riscos`  | Impacto | Probabilidade | Importância |
 |------------|---------|---------------| ----------- |
