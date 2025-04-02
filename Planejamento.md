@@ -44,29 +44,17 @@ Total: 17.5 PUCS, 350 horas a R$70,00/h, 43.75 dias trabalhados, R$24.500,00 em 
 * Risco 8 - Membros podem ficar temporariamente indisponíveis.
 * Risco 9 - Pouco interesse.
   
-Alto Baixo  
-Médio Baixo  
-Médio Médio  
-  
-Alto Baixo  
-Alto Baixo  
-Alto Baixo  
-  
-Médio Alto  
-Alto Médio  
-Alto Alto  
-  
 |  `Riscos`  | Impacto | Probabilidade | Importância |
 |------------|---------|---------------| ----------- |
-| `Risco 1`  |  |  |  |
-| `Risco 2`  |  |  |  |
-| `Risco 3`  |  |  |  |
-| `Risco 4`  |  |  |  |
-| `Risco 5`  |  |  |  |
-| `Risco 6`  |  |  |  |
-| `Risco 7`  |  |  |  |
-| `Risco 8`  |  |  |  |
-| `Risco 9`  |  |  |  |
+| `Risco 1`  | Alto | Baixo |  |
+| `Risco 2`  | Médio | Baixo |  |
+| `Risco 3`  | Médio | Médio |  |
+| `Risco 4`  | Alto | Baixo |  |
+| `Risco 5`  | Alto | Baixo |  |
+| `Risco 6`  | Alto | Baixo |  |
+| `Risco 7`  | Médio | Alto |  |
+| `Risco 8`  | Alto | Médio |  |
+| `Risco 9`  | Alto | Alto |  |
 
 ### Ações de Mitigação e contingência
 
