@@ -33,9 +33,27 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 | Descrição | O usuário pode procurar por receitas com tópicos ou especificações diferentes para visualizar. |
 | Ator | Usuário |
 | Pré-Condição | Estar com o aplicativo aberto |
-| Pós-Condição |  |
+| Pós-Condição | - |
 | Fluxo Principal | 1. O usuário acessa a opção de procurar receitas.<br> 2. O aplicativo retorna um menu drop-down com as categorias.<br>3. O usuário seleciona e confirma as categorias desejadas.<br>4. O aplicativo retorna um menu drop-down com os ingredientes.<br>5. O usuário seleciona e confirma os ingredientes desejados.<br>6. O aplicativo com base nas categorias e ingredientes selecionados retorna a(s) receita(s).<br>7. O usuário seleciona uma receita.<br>8. O aplicativo retorna os dados da receita.<br>9. O usuário seleciona o botão de “Cozinhei!”, marcando que cozinhou a receita.<br>10. O aplicativo reduz os ingredientes registrados pela quantidade especificada na receita. |
-| Fluxo Alternativo | Procurar Receitas |
+| Fluxo Alternativo | - |
+
+| Nome | Registrar Ingredientes |
+| ------------- | ------------- |
+| Descrição | O usuário pode cadastrar os ingredientes presentes em casa de maneira manual ou por meio de uma foto. |
+| Ator | Usuário |
+| Pré-Condição | Estar com o aplicativo aberto |
+| Pós-Condição | O aplicativo possui os ingredientes cadastrados. |
+| Fluxo Principal | 1. <br> 2. <br>3. <br>4. <br>5. <br>6. <br>7. br>8. |
+| Fluxo Alternativo | - |
+
+| Nome | Criar Lista de Compras |
+| ------------- | ------------- |
+| Descrição | O usuário pode utilizar o aplicativo para auxiliar na criação de sua lista de compras. |
+| Ator | Usuário |
+| Pré-Condição | Estar com o aplicativo aberto |
+| Pós-Condição | - |
+| Fluxo Principal | 1. <br> 2. <br>3. <br>4. <br>5. <br>6. <br>7. |
+| Fluxo Alternativo | - |
 
 
 # Especificação das Regras de Negócio
