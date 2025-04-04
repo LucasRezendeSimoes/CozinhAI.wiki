@@ -18,8 +18,14 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 ![asis Cria L](https://github.com/user-attachments/assets/2553ee6c-1323-4d1d-9fb8-6314403e39df)
 
 # Modelo de Processo To Be
+![tobe procura](https://github.com/user-attachments/assets/cfb03dce-bc7d-4331-89d6-8042c9288947)
+![tobe registra](https://github.com/user-attachments/assets/85281087-08a4-45e1-aed2-d7579defb5f1)
+![tobe Lista](https://github.com/user-attachments/assets/ee6cab06-64d3-4e92-8cf8-536f0ce20ebf)
+
 
 # Diagrama de Casos de uso
+![diagrama](https://github.com/user-attachments/assets/3eb79968-b33e-49a3-92a8-85215d0b94d8)
+
 
 # Especificação dos Casos de uso
 | Nome | Procurar Receitas |
