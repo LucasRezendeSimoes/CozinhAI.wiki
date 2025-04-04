@@ -39,4 +39,5 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 
 
 # Especificação das Regras de Negócio
+|Regra de negócio|
 # Especificação de Requisitos não funcionais
