@@ -62,5 +62,22 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 
 
 # Especificação das Regras de Negócio
-|Regra de negócio|
+| RN | Descrição |
+| - | - |
+| RN01| O usuário pode registrar os próprios ingredientes (Os ingredientes não necessariamente precisam estar cadastrados no aplicativo). |
+| RN02| O usuário pode criar uma lista de compras com ingredientes que não estão cadastrados. |
+| RN03 | Apenas as receitas presentes no banco de dados serão recomendadas. |
+| RN04 | O usuário deve escanear um código de barras para registrar um ingrediente pela câmera. |
+
 # Especificação de Requisitos não funcionais
+| RNF | Descrição |
+| - | - |
+| RNF01| Banco de dados PostgreSQL com as receitas. |
+| RNF02| Programa de web scraping criado utilizando Python, para adquirir receitas de sites de culinária, as armazenar no banco de dados e retornar solicitações do aplicativo. |
+| RNF03 | Front-end do Aplicativo responsivo. |
+| RNF04 | Aplicativo recomenda receitas baseadas nos ingredientes cadastrados. |
+| RNF05| O aplicativo será desenvolvido utilizando ReactNative. |
+| RNF06| O aplicativo possuirá uma conexão segura com a API. |
+| RNF07 | A API estará disponível 24/7. |
+| RNF08 | A API responderá em até 5 segundos. |
+| RNF09 | O aplicativo estará disponível em sistemas operacionais Android e IOS. |
