@@ -30,10 +30,10 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 # Especificação dos Casos de uso
 | Nome | Procurar Receitas |
 | ------------- | ------------- |
-| Descrição | Procurar Receitas |
-| Ator | Procurar Receitas |
-| Pré-Condição | Procurar Receitas |
-| Pós-Condição | Procurar Receitas |
+| Descrição | O usuário pode procurar por receitas com tópicos ou especificações diferentes para visualizar. |
+| Ator | Usuário |
+| Pré-Condição | Estar com o aplicativo aberto |
+| Pós-Condição |  |
 | Fluxo Principal | 1. O usuário acessa a opção de procurar receitas.<br> 2. O aplicativo retorna um menu drop-down com as categorias.<br>3. O usuário seleciona e confirma as categorias desejadas.<br>4. O aplicativo retorna um menu drop-down com os ingredientes.<br>5. O usuário seleciona e confirma os ingredientes desejados.<br>6. O aplicativo com base nas categorias e ingredientes selecionados retorna a(s) receita(s).<br>7. O usuário seleciona uma receita.<br>8. O aplicativo retorna os dados da receita.<br>9. O usuário seleciona o botão de “Cozinhei!”, marcando que cozinhou a receita.<br>10. O aplicativo reduz os ingredientes registrados pela quantidade especificada na receita. |
 | Fluxo Alternativo | Procurar Receitas |
 
