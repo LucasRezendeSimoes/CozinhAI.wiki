@@ -13,6 +13,9 @@ Documento Final: https://docs.google.com/document/d/1zDgglVIc_shtjJzbQMDybtOpuhH
 Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h4e6P5QZkRRxs/edit?usp=sharing
 
 # Modelo de Processo AS IS
+![asis Procurar R](https://github.com/user-attachments/assets/70469bae-8578-4454-9f35-1ca52067a7ea)
+![asis Registrar I](https://github.com/user-attachments/assets/eb9c2987-cf23-484d-b579-d24b61edff2b)
+![asis Cria L](https://github.com/user-attachments/assets/2553ee6c-1323-4d1d-9fb8-6314403e39df)
 
 # Modelo de Processo To Be
 
