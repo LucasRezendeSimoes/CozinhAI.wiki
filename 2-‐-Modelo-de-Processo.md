@@ -46,8 +46,8 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 | Ator | Usuário |
 | Pré-Condição | Estar com o aplicativo aberto |
 | Pós-Condição | O aplicativo possui os ingredientes cadastrados. |
-| Fluxo Principal | 1. <br> 2. <br>3. <br>4. <br>5. <br>6. <br>7. br>8. |
-| Fluxo Alternativo | - |
+| Fluxo Principal | 1. O usuário seleciona a opção de registrar os ingredientes no menu principal. <br> 2. O aplicativo retorna um menu drop-down com os diferentes ingredientes presentes no banco de dados, um botão para a função câmera e um botão para inserir um ingrediente que não está presente no menu. <br>3. O usuário seleciona e confirma os ingredientes desejados. <br>4. O aplicativo retorna uma lista com os ingredientes e solicitando as quantidades desejadas. <br>5. O usuário seleciona as quantidades desejada e confirma. <br>6. O aplicativo retorna os ingredientes com as quantidades. <br>7. O usuário confirma. <br>8. O aplicativo retorna uma mensagem de confirmação. |
+| Fluxo Alternativo |  1. O usuário seleciona cadastrar os ingredientes no menu principal. <br> 2. O aplicativo retorna um menu drop-down com os diferentes ingredientes e um botão para a função câmera e um botão para inserir um ingrediente que não está presente no menu. <br>3. O usuário seleciona a opção câmera e escaneia o código de barras do produto. <br>4. O aplicativo retorna qual item foi escaneado. <br>5. O usuário insere a quantidade daquele ingrediente e confirma. <br>6. O aplicativo retorna uma mensagem de confirmação. |
 
 ### Criar Lista de Compras
 
@@ -57,8 +57,8 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 | Ator | Usuário |
 | Pré-Condição | Estar com o aplicativo aberto |
 | Pós-Condição | - |
-| Fluxo Principal | 1. <br> 2. <br>3. <br>4. <br>5. <br>6. <br>7. |
-| Fluxo Alternativo | - |
+| Fluxo Principal | 1. O usuário seleciona a opção de lista de compras no menu principal. <br> 2. O aplicativo retorna um menu drop-down com os diferentes ingredientes e o botão “Visualizar Lista”. <br>3. O usuário adiciona ingredientes e as quantidades mínimas desejadas na lista de compras. <br>4. O usuário seleciona “Salvar” para salvar a lista de compras. <br>5. O aplicativo retorna a lista de compras e um botão “Comprei!”. <br>6. O usuário seleciona o botão “Comprei!”. <br>7. O aplicativo incrementa os ingredientes presentes na lista no seu registro de ingredientes. |
+| Fluxo Alternativo | 1. O usuário seleciona a aba de lista de compras no menu principal. <br> 2. O aplicativo retorna um menu drop-down com os diferentes ingredientes e o botão “Visualizar Lista”. <br>3. O usuário seleciona o botão “Visualizar Lista”. <br>4. O aplicativo retorna a lista de compras e um botão “Comprei!”. <br>5. O usuário seleciona o botão “Comprei!“. <br>6. O aplicativo incrementa os ingredientes presentes na lista no seu registro de ingredientes e manda uma mensagem de confirmação. |
 
 
 # Especificação das Regras de Negócio
