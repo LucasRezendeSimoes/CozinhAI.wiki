@@ -47,17 +47,31 @@ Total com riscos e Reuniões: 17 dias trabalhados (15 dias Sprint1, 2 dias Reuni
 * Risco 8 - Membros podem ficar temporariamente indisponíveis.
 * Risco 9 - Pouco interesse.
   
-|  `Riscos`  | Impacto | Probabilidade | Importância |
-|------------|---------|---------------| ----------- |
-| `Risco 1`  | Alto | Baixo |  |
-| `Risco 2`  | Médio | Baixo |  |
-| `Risco 3`  | Médio | Médio |  |
-| `Risco 4`  | Alto | Baixo |  |
-| `Risco 5`  | Alto | Baixo |  |
-| `Risco 6`  | Alto | Baixo |  |
-| `Risco 7`  | Médio | Alto |  |
-| `Risco 8`  | Alto | Médio |  |
-| `Risco 9`  | Alto | Alto |  |
+|  `Riscos`  | Impacto | Probabilidade |
+|------------|---------|---------------|
+| `Risco 1`  | Alto | Baixo |
+| `Risco 2`  | Médio | Baixo |
+| `Risco 3`  | Médio | Médio |
+| `Risco 4`  | Alto | Baixo |
+| `Risco 5`  | Alto | Baixo |
+| `Risco 6`  | Alto | Baixo |
+| `Risco 7`  | Médio | Alto |
+| `Risco 8`  | Alto | Médio |
+| `Risco 9`  | Alto | Alto |
+
+### Classificação de importância
+
+| Risco | Importância |
+| ----- | ----------- |
+| Risco 9 | Alta  |
+| Risco 7 | Alta  |
+| Risco 8 | Alta  |
+| Risco 1 | Média |
+| Risco 5 | Média |
+| Risco 6 | Média |
+| Risco 3 | Média |
+| Risco 4 | Média |
+| Risco 2 | Baixa |
 
 ### Ações de Mitigação e contingência
 
