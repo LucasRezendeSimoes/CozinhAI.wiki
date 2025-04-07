@@ -27,9 +27,12 @@ Tipos de Manipulação:  Ler Lista de Compras, Atualizar Lista de Compras, Criar
 | UC02: Procurar Receitas | 3+2 | 1  | 3  | 3  | 12 | 1 | 12 | 18 | 6 |
 | UC03: Criar lista de compras | 3+2 | 1  | 2  | 3  | 11 | 1 | 11 | 18 | 5.5 |  
 
-Total: 17.5 PUCS, 350 horas a R$70,00/h, 11 (10.937) dias trabalhados, R$6.160,00 em custos  
-Total com riscos: 14 dias trabalhados (120% original), arredondado para 15 dias, R$8.400,00 em custos
-Total com riscos e Reuniões: 17 dias trabalhados (15 dias Sprint1, 2 dias Reuniões), R$9.520,00 em custos  
+Total: 17.5 PUCS, 350 horas a R$70,00/h, 11 (10.937) dias trabalhados, R$6.160,00 em custos    
+Total com riscos: 14 dias trabalhados (120% original), arredondado para 15 dias, R$8.400,00 em custos  
+Total com riscos e Reuniões: 17 dias trabalhados (15 dias Sprint1, 2 dias Reuniões), R$9.520,00 em custos    
+
+![image](https://github.com/user-attachments/assets/881674d7-d418-4a35-8d37-55291f6d9981)
+
 
 # Estimativa de riscos
 ### Projeto
