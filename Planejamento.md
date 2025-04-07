@@ -29,7 +29,7 @@ Tipos de Manipulação:  Ler Lista de Compras, Atualizar Lista de Compras, Criar
 
 Total: 17.5 PUCS, 350 horas a R$70,00/h, 11 (10.937) dias trabalhados, R$6.160,00 em custos  
 Total com riscos: 14 dias trabalhados (120% original), arredondado para 15 dias, R$8.400,00 em custos
-Total com riscos e Reuniões: 17 dias trabalhados (15 Sprint 1, 2 Reuniões), R$9.520,00 em custos  
+Total com riscos e Reuniões: 17 dias trabalhados (15 dias Sprint1, 2 dias Reuniões), R$9.520,00 em custos  
 
 # Estimativa de riscos
 ### Projeto
