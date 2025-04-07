@@ -31,7 +31,11 @@ Total: 17.5 PUCS, 350 horas a R$70,00/h, 11 (10.937) dias trabalhados, R$6.160,0
 Total com riscos: 14 dias trabalhados (120% original), arredondado para 15 dias, R$8.400,00 em custos  
 Total com riscos e Reuniões: 17 dias trabalhados (15 dias Sprint1, 2 dias Reuniões), R$9.520,00 em custos    
 
+# Quadro Gantt
 ![image](https://github.com/user-attachments/assets/881674d7-d418-4a35-8d37-55291f6d9981)
+
+# Quadro Kanban
+![image](https://github.com/user-attachments/assets/043dd2f4-d4d6-43fb-8772-f1497fb74a78)
 
 
 # Estimativa de riscos
