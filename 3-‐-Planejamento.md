@@ -36,6 +36,7 @@ Total com riscos e Reuniões: 17 dias trabalhados (15 dias Sprint1, 2 dias Reuni
 
 # Quadro Kanban
 ![image](https://github.com/user-attachments/assets/043dd2f4-d4d6-43fb-8772-f1497fb74a78)
+https://trello.com/b/m0X8sLbb/cozinhai
 
 
 # Estimativa de riscos
