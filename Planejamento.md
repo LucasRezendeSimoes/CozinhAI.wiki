@@ -1,20 +1,21 @@
 # Plano de Gestão de Configuração de Software (GCS)
 ![image](https://github.com/user-attachments/assets/3083d524-d99d-4394-9cf5-c8e0d6c989e1)
 # Estimativas de complexidade  
-UC01 - Registrar Ingredientes:  
+
+- **UC01 - Registrar Ingredientes:**  
 Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
 Regras de negócio: RN01: O usuário pode registrar os próprios ingredientes  
 RN04: O usuário deve escanear um código de barras para registrar um ingrediente pela câmera  
 Entidades:  Ingredientes Registrados, Ingredientes  
 Tipos de Manipulação:  Ler os ingredientes registrados, Atualizar Ingredientes Registrados, Criar Ingredientes Registrados  
 
-UC02 - Procurar Receitas:  
+- **UC02 - Procurar Receitas:**  
 Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
 Regras de negócio: RN02: Apenas receitas presentes no banco de dados serão recomendadas.  
 Entidades:  Ingredientes Selecionados, Categorias Selecionadas, Ingredientes Registrados, Receitas  
 Tipos de Manipulação:  Ler Receitas, Atualizar Ingredientes Registrados  
 
-UC03 - Criar lista de compras:  
+- **UC03 - Criar lista de compras:**  
 Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
 Regras de negócio: RN03: O usuário pode criar uma lista de compras com ingredientes que não estão cadastrados.  
 Entidades:  Ingredientes Registrados, Lista de Compras, Ingredientes  
@@ -60,12 +61,12 @@ Total: 17.5 PUCS, 350 horas a R$70,00/h, 43.75 dias trabalhados, R$24.500,00 em 
 
 |  `Riscos`  | Probabilidade | Impacto | Contingência |
 |------------|---------------|---------| ------------ |
-| `Risco 1`  | Membros do grupo determinarão os sites dos quais receitas serão retiradas | Aceita | Usuários podem reportar receitas imprecisas |
-| `Risco 2`  | Aceita | Paralisar o webscraping em páginas recém atualizadas | Utilização de versões antigas das páginas |
-| `Risco 3`  | Boa documentação | Boa documentação | Aceita |
-| `Risco 4`  | Aceita | Utilizar versões LTS(Long Term Support) dos softwares | Retrabalhar as partes afetadas |
-| `Risco 5`  | Ter profissionais capacitados | Aceita | Treinar os membros |
-| `Risco 6`  | Utilizar algoritmos eficientes nos servidores/API | Implementar servidores escaláveis para o banco de dados/API | Aceita |
-| `Risco 7`  | Aceita | Membros multifuncionais | Remanejar tarefas |
-| `Risco 8`  | Aceita | Membros multifuncionais | Aceita |
-| `Risco 9`  | Marketing | Coletar feedback dos usuários | Aceita |
+| Risco 1  | Membros do grupo determinarão os sites dos quais receitas serão retiradas | Aceita | Usuários podem reportar receitas imprecisas |
+| Risco 2  | Aceita | Paralisar o webscraping em páginas recém atualizadas | Utilização de versões antigas das páginas |
+| Risco 3  | Boa documentação | Boa documentação | Aceita |
+| Risco 4  | Aceita | Utilizar versões LTS(Long Term Support) dos softwares | Retrabalhar as partes afetadas |
+| Risco 5  | Ter profissionais capacitados | Aceita | Treinar os membros |
+| Risco 6  | Utilizar algoritmos eficientes nos servidores/API | Implementar servidores escaláveis para o banco de dados/API | Aceita |
+| Risco 7  | Aceita | Membros multifuncionais | Remanejar tarefas |
+| Risco 8  | Aceita | Membros multifuncionais | Aceita |
+| Risco 9  | Marketing | Coletar feedback dos usuários | Aceita |
