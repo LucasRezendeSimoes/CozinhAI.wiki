@@ -91,7 +91,7 @@ Total com riscos e Reuniões: 17 dias trabalhados (15 dias Sprint1, 2 dias Reuni
     - Então: O aplicativo mostrará uma mensagem alertando o usuário que a lista está vazia.
 
 
-# Estimativa de riscos
+# 4 - Estimativa de riscos
 ### Projeto
 * Risco 1 - Receitas imprecisas/incompletas/incorretas.
 * Risco 2 - Atualizações em sites de receita, implementando medidas anti web scraping, necessitando retrabalho para adquirir novas receitas.
@@ -147,9 +147,9 @@ Total com riscos e Reuniões: 17 dias trabalhados (15 dias Sprint1, 2 dias Reuni
 | Risco 8  | Aceita | Membros multifuncionais | Aceita |
 | Risco 9  | Marketing | Coletar feedback dos usuários | Aceita |
 
-# Quadro Gantt
+# 4.1 - Quadro Gantt
 ![image](https://github.com/user-attachments/assets/881674d7-d418-4a35-8d37-55291f6d9981)
 
-# Quadro Kanban
+# 4.2 - Quadro Kanban
 ![image](https://github.com/user-attachments/assets/043dd2f4-d4d6-43fb-8772-f1497fb74a78)
 https://trello.com/b/m0X8sLbb/cozinhai
