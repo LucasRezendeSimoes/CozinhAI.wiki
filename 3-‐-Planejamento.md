@@ -28,7 +28,7 @@ Tipos de Manipulação:  Ler Lista de Compras, Atualizar Lista de Compras, Criar
 | UC02: Procurar Receitas | 3+2 | 1  | 3  | 3  | 12 | 1 | 12 | 18 | 6 |
 | UC03: Criar lista de compras | 3+2 | 1  | 2  | 3  | 11 | 1 | 11 | 18 | 5.5 |  
 
-### Estimativas de Esforço
+### 3 - Estimativas de Esforço
 
 Total: 17.5 PUCS, 350 horas a R$70,00/h, 11 (10.937) dias trabalhados, R$6.160,00 em custos    
 Total com riscos: 14 dias trabalhados (120% original), arredondado para 15 dias, R$8.400,00 em custos  
@@ -147,9 +147,9 @@ Total com riscos e Reuniões: 17 dias trabalhados (15 dias Sprint1, 2 dias Reuni
 | Risco 8  | Aceita | Membros multifuncionais | Aceita |
 | Risco 9  | Marketing | Coletar feedback dos usuários | Aceita |
 
-# 4.1 - Quadro Gantt
+# 5.1 - Quadro Gantt
 ![image](https://github.com/user-attachments/assets/881674d7-d418-4a35-8d37-55291f6d9981)
 
-# 4.2 - Quadro Kanban
+# 5.2 - Quadro Kanban
 ![image](https://github.com/user-attachments/assets/043dd2f4-d4d6-43fb-8772-f1497fb74a78)
 https://trello.com/b/m0X8sLbb/cozinhai
