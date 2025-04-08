@@ -1,7 +1,40 @@
 # Plano de Gestão de Configuração de Software (GCS)
 ![image](https://github.com/user-attachments/assets/3083d524-d99d-4394-9cf5-c8e0d6c989e1)
 
-# Histórias de Usuário
+# 1 - Estimativas de complexidade  
+
+- **UC01 - Registrar Ingredientes:**  
+Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
+Regras de negócio: RN01: O usuário pode registrar os próprios ingredientes  
+RN04: O usuário deve escanear um código de barras para registrar um ingrediente pela câmera  
+Entidades:  Ingredientes Registrados, Ingredientes  
+Tipos de Manipulação:  Ler os ingredientes registrados, Atualizar Ingredientes Registrados, Criar Ingredientes Registrados  
+
+- **UC02 - Procurar Receitas:**  
+Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
+Regras de negócio: RN02: Apenas receitas presentes no banco de dados serão recomendadas.  
+Entidades:  Ingredientes Selecionados, Categorias Selecionadas, Ingredientes Registrados, Receitas  
+Tipos de Manipulação:  Ler Receitas, Atualizar Ingredientes Registrados  
+
+- **UC03 - Criar lista de compras:**  
+Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
+Regras de negócio: RN03: O usuário pode criar uma lista de compras com ingredientes que não estão cadastrados.  
+Entidades:  Ingredientes Registrados, Lista de Compras, Ingredientes  
+Tipos de Manipulação:  Ler Lista de Compras, Atualizar Lista de Compras, Criar Lista de Compras, Atualizar Ingredientes Registrados  
+
+| UC   | Tipos de interação | Regras de negócio | Entidades | Tipos de manipulação | Total PNAs | Coeficiente | PA | DA | PUC |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| UC01: Registrar Ingredientes | 3+2 | 2  | 2  | 3  | 12  | 1 | 12 | 18 | 6 |
+| UC02: Procurar Receitas | 3+2 | 1  | 3  | 3  | 12 | 1 | 12 | 18 | 6 |
+| UC03: Criar lista de compras | 3+2 | 1  | 2  | 3  | 11 | 1 | 11 | 18 | 5.5 |  
+
+### Estimativas de Esforço
+
+Total: 17.5 PUCS, 350 horas a R$70,00/h, 11 (10.937) dias trabalhados, R$6.160,00 em custos    
+Total com riscos: 14 dias trabalhados (120% original), arredondado para 15 dias, R$8.400,00 em custos  
+Total com riscos e Reuniões: 17 dias trabalhados (15 dias Sprint1, 2 dias Reuniões), R$9.520,00 em custos    
+
+# 2 - Histórias de Usuário
 ### HU01
 - HU01 - Como interessado em culinária, eu quero encontrar receitas que contém ingredientes que já possuo, para cozinhar.
   - Fluxo normal:
@@ -56,44 +89,6 @@
     - Dado: Usuário já informou a quantidade mínima de ingredientes, mas nenhum ingrediente está abaixo deste mínimo.
     - Quando: Usuário clica na aba de lista de compras.
     - Então: O aplicativo mostrará uma mensagem alertando o usuário que a lista está vazia.
-
-# Estimativas de complexidade  
-
-- **UC01 - Registrar Ingredientes:**  
-Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
-Regras de negócio: RN01: O usuário pode registrar os próprios ingredientes  
-RN04: O usuário deve escanear um código de barras para registrar um ingrediente pela câmera  
-Entidades:  Ingredientes Registrados, Ingredientes  
-Tipos de Manipulação:  Ler os ingredientes registrados, Atualizar Ingredientes Registrados, Criar Ingredientes Registrados  
-
-- **UC02 - Procurar Receitas:**  
-Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
-Regras de negócio: RN02: Apenas receitas presentes no banco de dados serão recomendadas.  
-Entidades:  Ingredientes Selecionados, Categorias Selecionadas, Ingredientes Registrados, Receitas  
-Tipos de Manipulação:  Ler Receitas, Atualizar Ingredientes Registrados  
-
-- **UC03 - Criar lista de compras:**  
-Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
-Regras de negócio: RN03: O usuário pode criar uma lista de compras com ingredientes que não estão cadastrados.  
-Entidades:  Ingredientes Registrados, Lista de Compras, Ingredientes  
-Tipos de Manipulação:  Ler Lista de Compras, Atualizar Lista de Compras, Criar Lista de Compras, Atualizar Ingredientes Registrados  
-
-| UC   | Tipos de interação | Regras de negócio | Entidades | Tipos de manipulação | Total PNAs | Coeficiente | PA | DA | PUC |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| UC01: Registrar Ingredientes | 3+2 | 2  | 2  | 3  | 12  | 1 | 12 | 18 | 6 |
-| UC02: Procurar Receitas | 3+2 | 1  | 3  | 3  | 12 | 1 | 12 | 18 | 6 |
-| UC03: Criar lista de compras | 3+2 | 1  | 2  | 3  | 11 | 1 | 11 | 18 | 5.5 |  
-
-Total: 17.5 PUCS, 350 horas a R$70,00/h, 11 (10.937) dias trabalhados, R$6.160,00 em custos    
-Total com riscos: 14 dias trabalhados (120% original), arredondado para 15 dias, R$8.400,00 em custos  
-Total com riscos e Reuniões: 17 dias trabalhados (15 dias Sprint1, 2 dias Reuniões), R$9.520,00 em custos    
-
-# Quadro Gantt
-![image](https://github.com/user-attachments/assets/881674d7-d418-4a35-8d37-55291f6d9981)
-
-# Quadro Kanban
-![image](https://github.com/user-attachments/assets/043dd2f4-d4d6-43fb-8772-f1497fb74a78)
-https://trello.com/b/m0X8sLbb/cozinhai
 
 
 # Estimativa de riscos
@@ -151,3 +146,10 @@ https://trello.com/b/m0X8sLbb/cozinhai
 | Risco 7  | Aceita | Membros multifuncionais | Remanejar tarefas |
 | Risco 8  | Aceita | Membros multifuncionais | Aceita |
 | Risco 9  | Marketing | Coletar feedback dos usuários | Aceita |
+
+# Quadro Gantt
+![image](https://github.com/user-attachments/assets/881674d7-d418-4a35-8d37-55291f6d9981)
+
+# Quadro Kanban
+![image](https://github.com/user-attachments/assets/043dd2f4-d4d6-43fb-8772-f1497fb74a78)
+https://trello.com/b/m0X8sLbb/cozinhai
