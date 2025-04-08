@@ -1,7 +1,8 @@
 # CozinhaAI  
 ![image](https://github.com/user-attachments/assets/6134569d-8597-4e50-8b2e-2a98651e6c4b)
 
-## Resumo  
+## Resumo
+O aplicativo tem o intuito de auxiliar os usuários a encontrarem receitas, utilizando alimentos que possuem em sua casa ou em sua lista de compras.
 
 ## Integrantes
 
