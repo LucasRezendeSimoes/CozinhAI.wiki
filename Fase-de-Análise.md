@@ -12,7 +12,6 @@
 +Obter lista de receitas  
 +Obter dados da receita selecionada  
 +Obter dados da receita em site web  
-+Atualizar Banco de Dados  
 +Atualizar Ingredientes  
 +Atualizar Receitas  
 +Atualizar Categorias  
