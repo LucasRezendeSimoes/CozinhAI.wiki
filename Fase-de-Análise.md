@@ -19,6 +19,19 @@
 +Obter Ingredientes  
 +Obter Categorias   
 
-# 2 - Especifique os serviços candidatos (agrupe as operações candidatas por entidade e/ou contexto lógico)
+# 2 - Especifique os serviços candidatos (agrupe as operações candidatas por entidade e/ou contexto lógico)  
+<< Serviço Usuário>> -  
++Inserir Ingrediente por seleção   
++Inserir Ingrediente por digitação  
++Inserir Ingrediente por código de barra  
++Atualizar Quantidades de Ingredientes  
++Obter Ingredientes e Quantidades cadastradas (Para poder visualizar)  
++Obter lista de receitas  
++Obter dados da receita selecionada  
++Obter lista de compras  
++Obter Ingredientes  
++Obter Categorias  
+
+
 # 3 - Classifique os serviços candidatos e apresente as camadas de serviços.
 # 4 - Faça uma análise de gaps, levando em consideração os serviços e as operações candidatas.
