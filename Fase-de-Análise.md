@@ -32,6 +32,14 @@
 +Obter Ingredientes  
 +Obter Categorias  
 
+<<Serviço API>> 
++Obter dados da receita em site web  
+ 
+
+<<Serviço Web Scraper>>
++Atualizar Ingredientes  
++Atualizar Receitas  
++Atualizar Categorias  
 
 # 3 - Classifique os serviços candidatos e apresente as camadas de serviços.
 # 4 - Faça uma análise de gaps, levando em consideração os serviços e as operações candidatas.
