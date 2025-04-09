@@ -7,7 +7,8 @@
 +Inserir Ingrediente por seleção   
 +Inserir Ingrediente por digitação  
 +Inserir Ingrediente por código de barra  
-+Atualizar Quantidades de Ingredientes  
++Atualizar Quantidades de Ingredientes cadastrados  
+
 +Obter Ingredientes e Quantidades cadastradas  
 +Obter lista de receitas  
 +Obter dados da receita selecionada  
@@ -16,6 +17,7 @@
 +Atualizar Receitas  
 +Atualizar Categorias  
 +Obter lista de compras  
++Atualizar Quantidades de Ingredientes na lista de compras  
 +Obter Ingredientes  
 +Obter Categorias   
 
