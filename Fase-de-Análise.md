@@ -32,11 +32,11 @@
 +Obter Ingredientes  
 +Obter Categorias  
 
-<<Serviço API>> 
+<<Serviço API>>  
 +Obter dados da receita em site web  
  
 
-<<Serviço Web Scraper>>
+<<Serviço Web Scraper>>  
 +Atualizar Ingredientes  
 +Atualizar Receitas  
 +Atualizar Categorias  
