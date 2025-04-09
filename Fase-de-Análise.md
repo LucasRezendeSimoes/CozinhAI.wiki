@@ -10,7 +10,11 @@
 +Atualizar Quantidades de Ingredientes  
 +Obter Ingredientes e Quantidades cadastradas  
 +Obter lista de receitas  
-+Obter dados da receita  
++Obter dados da receita selecionada  
++Obter dados da receita em site web  
++Atualizar Ingredientes  
++Atualizar Receitas  
++Atualizar Categorias  
 +Obter lista de compras  
 +Obter Ingredientes  
 +Obter Categorias   
