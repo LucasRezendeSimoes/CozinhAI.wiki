@@ -21,7 +21,7 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 ### Procurar Receitas
 | Nome | Procurar Receitas |
 | ------------- | ------------- |
-| Descrição | O usuário pode procurar por receitas com tópicos ou especificações diferentes para visualizar. |
+| Descrição | O usuário pode procurar por receitas, especificando os ingredientes e/ou categorias desejados. |
 | Ator | Usuário |
 | Pré-Condição | Estar com o aplicativo aberto |
 | Pós-Condição | - |
@@ -32,7 +32,7 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 
 | Nome | Registrar Ingredientes |
 | ------------- | ------------- |
-| Descrição | O usuário pode cadastrar os ingredientes presentes em casa de maneira manual ou por meio de uma foto. |
+| Descrição | O usuário pode cadastrar os ingredientes presentes em casa por meio de seleção, de digitação ou por meio de uma foto. |
 | Ator | Usuário |
 | Pré-Condição | Estar com o aplicativo aberto |
 | Pós-Condição | O aplicativo possui os ingredientes cadastrados. |
