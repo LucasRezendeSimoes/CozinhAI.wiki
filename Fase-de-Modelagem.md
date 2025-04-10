@@ -55,7 +55,7 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 # Especificação das Regras de Negócio
 | RN | Descrição |
 | - | - |
-| RN01| O usuário pode registrar os próprios ingredientes (Os ingredientes não necessariamente precisam estar cadastrados no aplicativo). |
+| RN01| O usuário pode registrar os próprios ingredientes (Os ingredientes não necessariamente precisam estar cadastrados no banco de dados). |
 | RN02| O usuário pode criar uma lista de compras com ingredientes que não estão cadastrados. |
 | RN03 | Apenas as receitas presentes no banco de dados serão recomendadas. |
 | RN04 | O usuário deve escanear um código de barras para registrar um ingrediente pela câmera. |
