@@ -144,7 +144,7 @@ Total com riscos e Reuniões: 17 dias trabalhados (15 dias Sprint1, 2 dias Reuni
 | Risco 8  | Aceita | Membros multifuncionais | Aceita |
 | Risco 9  | Marketing | Coletar feedback dos usuários | Aceita |
 
-# 5.1 - Quadro Gantt
+# 5.1 - Cronograma
 ![image](https://github.com/user-attachments/assets/881674d7-d418-4a35-8d37-55291f6d9981)
 
 # 5.2 - Quadro Kanban
