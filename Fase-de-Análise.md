@@ -20,6 +20,8 @@
 +Obter Categorias   
 
 # 2 - Especifique os serviços candidatos (agrupe as operações candidatas por entidade e/ou contexto lógico)  
+![image](https://github.com/user-attachments/assets/ffec10f3-d0ab-442e-90d6-04ec13ffcee5)
+    
 << Serviço Usuário>> -  
 +Inserir Ingrediente por seleção   
 +Inserir Ingrediente por digitação  
