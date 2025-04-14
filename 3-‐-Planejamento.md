@@ -67,7 +67,7 @@ Total com riscos e Reuniões: 17 dias trabalhados (15 dias Sprint1, 2 dias Reuni
 
 ### HU04
 - HU04 - Como um chefe de cozinha, eu quero encontrar uma receita baseada no tipo de culinária do meu restaurante, para adicionar novos pratos ao cardápio.
-   - Fluxo normal:
+  - Fluxo normal:
     - Dado: Usuário informou ingredientes suficientes para receitas que se adequam aos parâmetros de procura.
     - Quando: Clicar na aba de pesquisa de receitas e selecionar Mexicana como categoria.
     - Então: O sistema apresenta receitas que possuem a categoria especificada na procura.
