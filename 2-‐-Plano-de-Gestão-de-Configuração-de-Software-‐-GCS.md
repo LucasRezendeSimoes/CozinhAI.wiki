@@ -10,17 +10,49 @@ Itens de configuração: coisas que mudamos e progredimos ao decorrer do desenvo
 
 # 1 - Itens de configuração (IC's) do seu projeto
 ### GitHub
-* Características
-* Descrição
-* Responsável
+* Características: 
+* Descrição: 
+* Responsável: Equipe
+
 ### Canvas
+* Características: 
+* Descrição: 
+* Responsável: Equipe
+
 ### Kanban
+* Características: 
+* Descrição: 
+* Responsável: Fernando, Lucas e Murilo
+
 ### Cronograma
+* Características: 
+* Descrição: 
+* Responsável: Rodrigo
+
 ### AS-IS
+* Características: 
+* Descrição: 
+* Responsável: Rodrigo
+
 ### TO-BE
+* Características: 
+* Descrição: 
+* Responsável: Equipe
+
 ### Diagrama de Casos de usuário
+* Características: 
+* Descrição: 
+* Responsável: 
+
 ### Requisitos Não Funcionais
+* Características: 
+* Descrição: 
+* Responsável: Murilo e Rodrigo
+
 ### Regras de Negócio
+* Características: 
+* Descrição: 
+* Responsável: Murilo e Rodrigo
 
 # 2 - Diretrizes para identificação dos IC's do projeto
 
