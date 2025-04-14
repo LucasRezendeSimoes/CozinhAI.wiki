@@ -8,7 +8,7 @@
 
 Itens de configuração: coisas que mudamos e progredimos ao decorrer do desenvolvimento do projeto, tipo o canvas, o próprio GitHub, etc 
 
-# 1 - Itens de configuração (IC's) do seu projeto
+# 1 - Itens de configuração (IC's) do seu projeto e Diretrizes para identificação
 ### GitHub
 * **Características:** 
 * **Descrição:** 
@@ -53,8 +53,6 @@ Itens de configuração: coisas que mudamos e progredimos ao decorrer do desenvo
 * **Características:** 
 * **Descrição:** 
 * **Responsável:** Murilo e Rodrigo
-
-# 2 - Diretrizes para identificação dos IC's do projeto
 
 # 3 - Regras para organização dos IC's no repositório do projeto
 
