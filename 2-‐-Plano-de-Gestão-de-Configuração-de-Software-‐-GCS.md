@@ -10,48 +10,48 @@ Itens de configuração: coisas que mudamos e progredimos ao decorrer do desenvo
 
 # 1 - Itens de configuração (IC's) do seu projeto e Diretrizes para identificação
 ### GitHub
-* **Características:** 
-* **Descrição:** 
+* **Características:** Repositório, Wiki, Arquivos.
+* **Descrição:** O GitHub é um repositório onde a equipe armazena as informações do projeto e explicamos na wiki o passo a passo de cada parte do projeto.
 * **Responsável:** Equipe
 
 ### Canvas
-* **Características:** 
-* **Descrição:** 
+* **Características:** Justificativas, Obj SMART, Benefícios, Produto, Requisitos, Stakeholders, Equipe, Premissas, Grupo de Entregas, Restrições, Riscos, Linha do tempo, Custos.
+* **Descrição:** O Canvas é uma maneira de organizar e resumir as informações do projeto para os interessados.
 * **Responsável:** Equipe
 
 ### Kanban
-* **Características:** 
-* **Descrição:** 
+* **Características:** Histórias de usuário, Afazeres, Fazendo, Feito.
+* **Descrição:** Maneira de organizar para equipe os afazeres que já estão feitos ou em desenvolvimento.
 * **Responsável:** Fernando, Lucas e Murilo
 
 ### Cronograma
-* **Características:** 
-* **Descrição:** 
+* **Características:** Dias, Preços, Equipe.
+* **Descrição:** Gráfico que mostra o plano de desenvolvimento do projeto.
 * **Responsável:** Rodrigo
 
 ### AS-IS
-* **Características:** 
-* **Descrição:** 
+* **Características:** Fluxograma.
+* **Descrição:** O projeto de maneira simplificada e com problemas ocorrendo.
 * **Responsável:** Rodrigo
 
 ### TO-BE
-* **Características:** 
-* **Descrição:** 
+* **Características:** Fluxograma.
+* **Descrição:** O projeto com os problemas do AS-IS resolvidos e de maneira melhorada.
 * **Responsável:** Equipe
 
 ### Diagrama de Casos de usuário
-* **Características:** 
-* **Descrição:** 
-* **Responsável:** 
+* **Características:** Atores, Requisitos funcionais, Aplicativo.
+* **Descrição:** Gráfico que mostra o que um usuário pode realizar enquanto interage com o sistema.
+* **Responsável:** Murilo e Rodrigo
 
 ### Requisitos Não Funcionais
-* **Características:** 
-* **Descrição:** 
+* **Características:** Informações do projeto.
+* **Descrição:** Possui informações técnicas do projeto, como linguagens, detalhes e etc.
 * **Responsável:** Murilo e Rodrigo
 
 ### Regras de Negócio
-* **Características:** 
-* **Descrição:** 
+* **Características:** Exigências do projeto.
+* **Descrição:** Maneiras como a equipe decidiu que o projeto seguisse.
 * **Responsável:** Murilo e Rodrigo
 
 # 3 - Regras para organização dos IC's no repositório do projeto
