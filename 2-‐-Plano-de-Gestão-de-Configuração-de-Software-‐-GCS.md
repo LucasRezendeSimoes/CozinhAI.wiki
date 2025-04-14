@@ -55,6 +55,7 @@ Itens de configuração: coisas que mudamos e progredimos ao decorrer do desenvo
 * **Responsável:** Murilo e Rodrigo
 
 # 3 - Regras para organização dos IC's no repositório do projeto
+Os componentes práticos do projeto serão organizados em pastas no repositório, divididos em aplicativo, API e aplicação web scraper.
 
 # 4 - Regras para o controle de mudanças e de versionamento dos IC's  
 Utiliza as ferramentas já presentes no GitHub para fazer o controle de mudanças e versionamento, onde apenas pessoas autorizadas podem editar arquivos, e são salvas mudanças com data e usuário responsável por estas
