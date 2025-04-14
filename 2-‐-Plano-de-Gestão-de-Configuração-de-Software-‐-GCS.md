@@ -23,5 +23,7 @@ Itens de configuração: coisas que mudamos e progredimos ao decorrer do desenvo
 9. Regras de Negócio
 # 2 - Diretrizes para identificação dos IC's do projeto
 # 3 - Regras para organização dos IC's no repositório do projeto
-# 4 - Regras para o controle de mudanças e de versionamento dos IC's
+# 4 - Regras para o controle de mudanças e de versionamento dos IC's  
+Se utiliza das ferramentas já presentes no github para fazer o controle de mudanças e versionamento.
+
 
