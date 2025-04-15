@@ -27,9 +27,9 @@ Tipos de Manipulação:  Ler Lista de Compras, Atualizar Lista de Compras, Criar
 
 ### Estimativas de Esforço
 
-Total: 17.5 PUCS, 350 horas a R$70,00/h com 4 desenvolvedores, 11 (10.937) dias trabalhados, R$6.160,00 em custos    
-Total com riscos: 14 dias trabalhados (120% original), arredondado para 15 dias, R$8.400,00 em custos  
-Total com riscos e Reuniões: 18 dias trabalhados (15 dias Sprint1, 3 dias Reuniões), R$10.080,00 em custos    
+Total: 17.5 PUCS, 350 horas a R$70,00/h com 4 desenvolvedores, 11 (10.937) dias trabalhados, R$24.640,00 em custos    
+Total com riscos: 14 dias trabalhados (120% original), arredondado para 15 dias, R$33.600,00 em custos  
+Total com riscos e Reuniões: 18 dias trabalhados (15 dias Sprint1, 3 dias Reuniões), R$40.320,00 em custos    
 
 # 2 - Histórias de Usuário
 ### HU01
