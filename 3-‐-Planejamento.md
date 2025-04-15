@@ -145,7 +145,8 @@ Total com riscos e Reuniões: 18 dias trabalhados (15 dias Sprint1, 3 dias Reuni
 | Risco 9  | Marketing | Coletar feedback dos usuários | Aceita |
 
 # 5.1 - Cronograma
-![image](https://github.com/user-attachments/assets/b3e1b2f0-b327-4da3-989a-89fc88e24061)
+![Screenshot_2503](https://github.com/user-attachments/assets/50425b9d-5db5-439b-85d1-73b8b518139f)
+
 
 # 5.2 - Quadro Kanban
 ![image](https://github.com/user-attachments/assets/043dd2f4-d4d6-43fb-8772-f1497fb74a78)
