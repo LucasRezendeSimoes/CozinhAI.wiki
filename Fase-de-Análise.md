@@ -4,7 +4,9 @@
 4. Faça uma análise de gaps, levando em consideração os serviços e as operações candidatas.
 
 # 1 - Liste as operações candidatas a serviços (analise o modelo tobe e os fluxos dos casos de uso)  
-+Inserir Ingrediente por seleção   
+|Operação Candidata|
+|-|
++Inserir Ingrediente por seleção
 +Inserir Ingrediente por digitação  
 +Inserir Ingrediente por código de barra  
 +Atualizar Quantidades de Ingredientes  
@@ -44,4 +46,11 @@
 +Atualizar Categorias  
 
 # 3 - Classifique os serviços candidatos e apresente as camadas de serviços.
+## Serviço de tarefa
+
+## Serviço de entidade
+
+## Serviço utilitário
+
+
 # 4 - Faça uma análise de gaps, levando em consideração os serviços e as operações candidatas.
