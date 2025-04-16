@@ -43,15 +43,16 @@
 +Obter Categorias  
 
 ## API
-+Obter dados da receita em site web
++Atualizar Ingredientes  
++Atualizar Receitas  
++Atualizar Categorias
+
 ### Serviço de tarefa
 ### Serviço de entidade
 ### Serviço utilitário
 
 ## Web Scraper
-+Atualizar Ingredientes  
-+Atualizar Receitas  
-+Atualizar Categorias
++Obter dados da receita em site web
 ### Serviço de tarefa
 ### Serviço de entidade
 ### Serviço utilitário
