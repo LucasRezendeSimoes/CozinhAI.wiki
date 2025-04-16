@@ -25,36 +25,6 @@
 ![image](https://github.com/user-attachments/assets/5aa2a40e-2ed7-4ee5-a491-bc946a998e3b)
 
 # 3 - Classifique os serviços candidatos e apresente as camadas de serviços.
-## Usuário
-### Serviço de tarefa
-+Inserir Ingrediente por seleção   
-+Inserir Ingrediente por digitação  
-+Inserir Ingrediente por código de barra  
-+Atualizar Quantidades de Ingredientes  
-
-### Serviço de entidade
-+Obter Ingredientes e Quantidades cadastradas (Para poder visualizar)  
-+Obter lista de receitas  
-+Obter dados da receita selecionada  
-+Obter lista de compras  
-
-### Serviço utilitário
-+Obter Ingredientes  
-+Obter Categorias  
-
-## API
-### Serviço de tarefa
-+Atualizar Ingredientes  
-+Atualizar Receitas  
-+Atualizar Categorias
-### Serviço de entidade
-### Serviço utilitário
-
-## Web Scraper
-### Serviço de tarefa
-### Serviço de entidade
-+Obter dados da receita em site web
-### Serviço utilitário
 
 # 4 - Faça uma análise de gaps, levando em consideração os serviços e as operações candidatas.
 Não teremos pois não reutilizaremos nada
