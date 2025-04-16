@@ -25,6 +25,7 @@
 ![image](https://github.com/user-attachments/assets/5aa2a40e-2ed7-4ee5-a491-bc946a998e3b)
 
 # 3 - Classifique os serviços candidatos e apresente as camadas de serviços.
+![image](https://github.com/user-attachments/assets/11daccf1-1048-4d27-9a8f-6cfae7c3cf3f)
 
 # 4 - Faça uma análise de gaps, levando em consideração os serviços e as operações candidatas.
 |Serviço Candidato | Operação Candidata | Cenário de Reuso |
