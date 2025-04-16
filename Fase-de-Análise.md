@@ -22,7 +22,7 @@
 +Obter Categorias   
 
 # 2 - Especifique os serviços candidatos (agrupe as operações candidatas por entidade e/ou contexto lógico)  
-![image](https://github.com/user-attachments/assets/ffec10f3-d0ab-442e-90d6-04ec13ffcee5)
+![image](https://github.com/user-attachments/assets/5aa2a40e-2ed7-4ee5-a491-bc946a998e3b)
 
 # 3 - Classifique os serviços candidatos e apresente as camadas de serviços.
 ## Usuário
