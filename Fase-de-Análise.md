@@ -29,8 +29,8 @@
 # 4 - Faça uma análise de gaps, levando em consideração os serviços e as operações candidatas.
 |Serviço Candidato | Operação Candidata | Cenário de Reuso |
 |-|-|-|
-| Serviço Web Scraper | Web Scraper | Obter dados da receita em site web | Operação não existente|
-| Serviço API | Web Scraper | Obter dados da receita em site web | Operação não existente|
+| Serviço Web Scraper | Obter dados da receita em site web | Operação não existente|
+| Serviço API | Obter dados da receita em site web | Operação não existente|
 | Serviço API | Atualizar Ingredientes | Operação não existente |
 | Serviço API | Atualizar Receitas | Operação não existente |
 | Serviço Usuário | Atualizar Categorias | Operação não existente |
