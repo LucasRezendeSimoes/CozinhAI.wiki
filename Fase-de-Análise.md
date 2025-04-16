@@ -29,14 +29,17 @@
 # 4 - Faça uma análise de gaps, levando em consideração os serviços e as operações candidatas.
 |Serviço Candidato | Operação Candidata | Cenário de Reuso |
 |-|-|-|
-| Web Scraper | Obter dados da receita em site web | Operação não existente|
-|  |  | Operação não existente |
-|  |  | Operação não existente |
-|  |  | Operação não existente |
-|  |  | Operação não existente |
-|  |  | Operação não existente |
-|  |  | Operação não existente |
-|  |  | Operação não existente |
-|  |  | Operação não existente |
-|  |  | Operação não existente |
-|  |  | Operação não existente |
+| Serviço Web Scraper | Web Scraper | Obter dados da receita em site web | Operação não existente|
+| Serviço API | Web Scraper | Obter dados da receita em site web | Operação não existente|
+| Serviço API | Atualizar Ingredientes | Operação não existente |
+| Serviço API | Atualizar Receitas | Operação não existente |
+| Serviço Usuário | Atualizar Categorias | Operação não existente |
+| Serviço Usuário | Inserir Ingredientes por seleção | Operação não existente |
+| Serviço Usuário | Inserir Ingredientes por digitação | Operação não existente |
+| Serviço Usuário | Atualizar Quantidades de ingredientes | Operação não existente |
+| Serviço Usuário | Obter Ingredientes e quantidades cadastradas (Para poder visualizar) | Operação não existente |
+| Serviço Usuário | Obter lista de receitas | Operação não existente |
+| Serviço Usuário | Obter dados da receita selecionada | Operação não existente |
+| Serviço Usuário | Obter Lista de compras | Operação não existente |
+| Serviço Usuário | Obter Ingredientes | Operação não existente |
+| Serviço Usuário | Obter Categorias | Operação não existente |
