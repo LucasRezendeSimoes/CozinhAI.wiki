@@ -30,11 +30,32 @@
 # 4 - Análise de Gaps
 |Serviço Candidato | Operação Candidata | Cenário de Reuso |
 |-|-|-|
-| Serviço Web Scraper | Obter dados da receita em site web | Operação não existente|
-| Serviço API | Obter dados da receita em site web | Operação não existente|
+| Serviço Usuário | Obter lista de receitas ||
+| Serviço Usuário | Obter dados da receita selecionada ||
+| Serviço Usuário | Obter lista de compras ||
+| Serviço Usuário | Obter Ingredientes Registrados ||
+
+| Serviço Procurar Receitas| Obter lista de receitas ||
+| Serviço Procurar Receitas| Obter dados da receita selecionada ||
+| Serviço Procurar Receitas| Atualizar Quantidades de Ingredientes ||
+| Serviço Procurar Receitas| Obter Ingredientes ||
+| Serviço Procurar Receitas| Obter Categorias ||
+
+| Serviço Web Scraper | Obter dados da receita em site web | Operação não existente |
+
 | Serviço API | Atualizar Ingredientes | Operação não existente |
 | Serviço API | Atualizar Receitas | Operação não existente |
-| Serviço Usuário | Atualizar Categorias | Operação não existente |
+| Serviço API | Atualizar Categorias | Operação não existente|
+
+| Serviço Lista de Compras |||
+| Serviço Registrar Ingredientes |||
+
+
+
+
+
+
+| Serviço Usuário |  | Operação não existente |
 | Serviço Usuário | Inserir Ingredientes por seleção | Operação não existente |
 | Serviço Usuário | Inserir Ingredientes por digitação | Operação não existente |
 | Serviço Usuário | Atualizar Quantidades de ingredientes | Operação não existente |
