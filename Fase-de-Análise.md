@@ -4,22 +4,22 @@
 4. Faça uma análise de gaps, levando em consideração os serviços e as operações candidatas.
 
 # 1 - Liste as operações candidatas a serviços (analise o modelo tobe e os fluxos dos casos de uso)  
-|Operação Candidata|
-|-|
-+Inserir Ingrediente por seleção
-+Inserir Ingrediente por digitação  
-+Inserir Ingrediente por código de barra  
-+Atualizar Quantidades de Ingredientes  
-+Obter Ingredientes e Quantidades cadastradas  
-+Obter lista de receitas  
-+Obter dados da receita selecionada  
-+Obter dados da receita em site web  
-+Atualizar Ingredientes  
-+Atualizar Receitas  
-+Atualizar Categorias  
-+Obter lista de compras  
-+Obter Ingredientes  
-+Obter Categorias   
+|Operação Candidata| Modelo To Be | Casos de Uso |
+|-|-|-|
+| +Inserir Ingrediente por seleção | Registrar Ingredientes | Registrar Ingredientes|
+| +Inserir Ingrediente por digitação | Registrar Ingredientes | Registrar Ingredientes |
+| +Inserir Ingrediente por código de barra | Registrar Ingredientes | Registrar Ingredientes |
+| +Atualizar Quantidades de Ingredientes | Gerenciar Lista de Compras | Gerenciar Lista de Compras |
+| +Obter Ingredientes e Quantidades cadastradas | Procurar Receitas | Procurar Receitas |
+| +Obter lista de receitas | Procurar Receitas | Procurar Receitas |
+| +Obter dados da receita selecionada | Procurar Receitas | Procurar Receitas |
+| +Obter dados da receita em site web | Atualizar Informações | - |
+| +Atualizar Ingredientes | Atualizar Informações | - |
+| +Atualizar Receitas | Atualizar Informações | - |
+| +Atualizar Categorias | Atualizar Informações | - |
+| +Obter lista de compras | Gerenciar Lista de Compras | Gerenciar Lista de Compras |
+| +Obter Ingredientes | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras |
+| +Obter Categorias | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras |
 
 # 2 - Especifique os serviços candidatos (agrupe as operações candidatas por entidade e/ou contexto lógico)  
 ![image](https://github.com/user-attachments/assets/5aa2a40e-2ed7-4ee5-a491-bc946a998e3b)
