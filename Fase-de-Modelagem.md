@@ -11,6 +11,8 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 ![tobe procura](https://github.com/user-attachments/assets/cfb03dce-bc7d-4331-89d6-8042c9288947)
 ![tobe registra](https://github.com/user-attachments/assets/85281087-08a4-45e1-aed2-d7579defb5f1)
 ![tobe Lista](https://github.com/user-attachments/assets/ee6cab06-64d3-4e92-8cf8-536f0ce20ebf)
+![Diagrama sem nome](https://github.com/user-attachments/assets/d880a5a9-9738-4a8d-9ef5-0053d9ceba06)
+
 
 
 # Diagrama de Casos de uso
