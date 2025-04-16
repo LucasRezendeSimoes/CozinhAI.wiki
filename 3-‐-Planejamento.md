@@ -13,7 +13,7 @@ Regras de negócio: RN02: Apenas receitas presentes no banco de dados serão rec
 Entidades:  Ingredientes Selecionados, Categorias Selecionadas, Ingredientes Registrados, Receitas  
 Tipos de Manipulação:  Ler Receitas, Atualizar Ingredientes Registrados  
 
-- **UC03 - Criar lista de compras:**  
+- **UC03 - Gerenciar lista de compras:**  
 Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
 Regras de negócio: RN03: O usuário pode criar uma lista de compras com ingredientes que não estão cadastrados.  
 Entidades:  Ingredientes Registrados, Lista de Compras, Ingredientes  
@@ -23,7 +23,7 @@ Tipos de Manipulação:  Ler Lista de Compras, Atualizar Lista de Compras, Criar
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | UC01: Registrar Ingredientes | 3+2 | 2  | 2  | 3  | 12  | 1 | 12 | 18 | 6 |
 | UC02: Procurar Receitas | 3+2 | 1  | 3  | 3  | 12 | 1 | 12 | 18 | 6 |
-| UC03: Criar lista de compras | 3+2 | 1  | 2  | 3  | 11 | 1 | 11 | 18 | 5.5 |  
+| UC03: Gerenciar lista de compras | 3+2 | 1  | 2  | 3  | 11 | 1 | 11 | 18 | 5.5 |  
 
 ### Estimativas de Esforço
 
