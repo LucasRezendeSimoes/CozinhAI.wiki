@@ -43,18 +43,17 @@
 +Obter Categorias  
 
 ## API
+### Serviço de tarefa
 +Atualizar Ingredientes  
 +Atualizar Receitas  
 +Atualizar Categorias
-
-### Serviço de tarefa
 ### Serviço de entidade
 ### Serviço utilitário
 
 ## Web Scraper
-+Obter dados da receita em site web
 ### Serviço de tarefa
 ### Serviço de entidade
++Obter dados da receita em site web
 ### Serviço utilitário
 
 # 4 - Faça uma análise de gaps, levando em consideração os serviços e as operações candidatas.
