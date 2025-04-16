@@ -57,3 +57,4 @@
 ### Serviço utilitário
 
 # 4 - Faça uma análise de gaps, levando em consideração os serviços e as operações candidatas.
+Não teremos pois não reutilizaremos nada
