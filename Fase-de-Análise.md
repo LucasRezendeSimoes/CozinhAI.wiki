@@ -9,7 +9,7 @@
 | +Inserir Ingrediente por seleção | Registrar Ingredientes | Registrar Ingredientes|
 | +Inserir Ingrediente por digitação | Registrar Ingredientes | Registrar Ingredientes |
 | +Inserir Ingrediente por código de barra | Registrar Ingredientes | Registrar Ingredientes |
-| +Atualizar Quantidades de Ingredientes | Gerenciar Lista de Compras | Gerenciar Lista de Compras |
+| +Atualizar Quantidades de Ingredientes | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras |
 | +Obter Ingredientes e Quantidades cadastradas | Procurar Receitas | Procurar Receitas |
 | +Obter lista de receitas | Procurar Receitas | Procurar Receitas |
 | +Obter dados da receita selecionada | Procurar Receitas | Procurar Receitas |
