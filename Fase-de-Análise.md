@@ -23,27 +23,6 @@
 
 # 2 - Especifique os serviços candidatos (agrupe as operações candidatas por entidade e/ou contexto lógico)  
 ![image](https://github.com/user-attachments/assets/ffec10f3-d0ab-442e-90d6-04ec13ffcee5)
-    
-<< Serviço Usuário>>  
-+Inserir Ingrediente por seleção   
-+Inserir Ingrediente por digitação  
-+Inserir Ingrediente por código de barra  
-+Atualizar Quantidades de Ingredientes  
-+Obter Ingredientes e Quantidades cadastradas (Para poder visualizar)  
-+Obter lista de receitas  
-+Obter dados da receita selecionada  
-+Obter lista de compras  
-+Obter Ingredientes  
-+Obter Categorias  
-
-<<Serviço API>>  
-+Obter dados da receita em site web  
- 
-
-<<Serviço Web Scraper>>  
-+Atualizar Ingredientes  
-+Atualizar Receitas  
-+Atualizar Categorias  
 
 # 3 - Classifique os serviços candidatos e apresente as camadas de serviços.
 ## Usuário
