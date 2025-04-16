@@ -5,7 +5,8 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 # Modelo de Processo AS IS
 ![asis Procurar R](https://github.com/user-attachments/assets/70469bae-8578-4454-9f35-1ca52067a7ea)  
 ![asis Registrar I](https://github.com/user-attachments/assets/eb9c2987-cf23-484d-b579-d24b61edff2b)  
-![asis Cria L](https://github.com/user-attachments/assets/2553ee6c-1323-4d1d-9fb8-6314403e39df)  
+![Diagrama sem nome](https://github.com/user-attachments/assets/d64c4d64-5382-4f4f-b60d-eb21080fb61c)
+
 
 # Modelo de Processo To Be
 ![tobe procura](https://github.com/user-attachments/assets/cfb03dce-bc7d-4331-89d6-8042c9288947)
@@ -17,7 +18,8 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 
 
 # Diagrama de Casos de uso
-![diagrama](https://github.com/user-attachments/assets/3eb79968-b33e-49a3-92a8-85215d0b94d8)
+![casos](https://github.com/user-attachments/assets/c78cf8c0-ab49-4282-b391-5d9dc8824e8a)
+
 
 
 # Especificação dos Casos de uso
@@ -43,11 +45,11 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 | Fluxo Alternativo (Código de barras) |  1. O usuário seleciona a opção de registrar os ingredientes no menu principal. <br> 2. O aplicativo retorna um menu drop-down com os diferentes ingredientes e um botão para a função câmera e um botão para inserir um ingrediente que não está presente no menu. <br>3. O usuário seleciona a opção câmera e escaneia o código de barras do produto. <br>4. O aplicativo retorna qual item foi escaneado. <br>5. O usuário insere a quantidade daquele ingrediente e confirma. <br>6. O aplicativo retorna uma mensagem de confirmação. |
 | Fluxo Alternativo (Digitar o ingrediente) |1. O usuário seleciona a opção de registrar os ingredientes no menu principal. <br> 2. O aplicativo retorna um menu drop-down com os diferentes ingredientes presentes no banco de dados, um botão para a função câmera e um botão para inserir um ingrediente que não está presente no menu. <br>3. O usuário seleciona a opção de digitar/criar o ingrediente e digita o nome do ingrediente <br>4. O sistema cria o ingrediente com o nome digitado. <br>5. O usuário insere a quantidade daquele ingrediente e confirma. <br>6. O aplicativo retorna uma mensagem de confirmação. |
 
-### Criar Lista de Compras
+### Gerenciar Lista de Compras
 
-| Nome | Criar Lista de Compras |
+| Nome | Gerenciar Lista de Compras |
 | ------------- | ------------- |
-| Descrição | O usuário pode utilizar o aplicativo para auxiliar na criação de sua lista de compras. |
+| Descrição | O usuário pode utilizar o aplicativo para gerenciar sua lista de compras. |
 | Ator | Usuário |
 | Pré-Condição | Estar com o aplicativo aberto |
 | Pós-Condição | - |
