@@ -30,3 +30,13 @@
 |Serviço Candidato | Operação Candidata | Cenário de Reuso |
 |-|-|-|
 | Web Scraper | Obter dados da receita em site web | Operação não existente|
+|  | Operação não existente |
+|  | Operação não existente |
+|  | Operação não existente |
+|  | Operação não existente |
+|  | Operação não existente |
+|  | Operação não existente |
+|  | Operação não existente |
+|  | Operação não existente |
+|  | Operação não existente |
+|  | Operação não existente |
