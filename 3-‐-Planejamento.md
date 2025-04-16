@@ -134,15 +134,15 @@ Total com riscos e Reuniões: 18 dias trabalhados (15 dias Sprint1, 3 dias Reuni
 
 |  `Riscos`  | Probabilidade | Impacto | Contingência |
 |------------|---------------|---------| ------------ |
-| Risco 1  | Membros do grupo determinarão os sites dos quais receitas serão retiradas | Aceita | Usuários podem reportar receitas imprecisas |
-| Risco 2  | Aceita | Paralisar o webscraping em páginas recém atualizadas | Utilização de versões antigas das páginas |
-| Risco 3  | Boa documentação | Boa documentação | Aceita |
-| Risco 4  | Aceita | Utilizar versões LTS(Long Term Support) dos softwares | Retrabalhar as partes afetadas |
-| Risco 5  | Ter profissionais capacitados | Aceita | Treinar os membros |
-| Risco 6  | Utilizar algoritmos eficientes nos servidores/API | Implementar servidores escaláveis para o banco de dados/API | Aceita |
-| Risco 7  | Aceita | Membros multifuncionais | Remanejar tarefas |
-| Risco 8  | Aceita | Membros multifuncionais | Aceita |
-| Risco 9  | Marketing | Coletar feedback dos usuários | Aceita |
+| Risco 1  | Membros do grupo determinarão os sites dos quais receitas serão retiradas | - | Usuários podem reportar receitas imprecisas |
+| Risco 2  | - | Paralisar o webscraping em páginas recém atualizadas | Utilização de versões antigas das páginas |
+| Risco 3  | Boa documentação | Boa documentação | - |
+| Risco 4  | - | Utilizar versões LTS(Long Term Support) dos softwares | Retrabalhar as partes afetadas |
+| Risco 5  | Ter profissionais capacitados | - | Treinar os membros |
+| Risco 6  | Utilizar algoritmos eficientes nos servidores/API | Implementar servidores escaláveis para o banco de dados/API | - |
+| Risco 7  | - | Membros multifuncionais | Remanejar tarefas |
+| Risco 8  | - | Membros multifuncionais | - |
+| Risco 9  | Marketing | Coletar feedback dos usuários | - |
 
 # 5.1 - Cronograma
 ![Screenshot_2503](https://github.com/user-attachments/assets/50425b9d-5db5-439b-85d1-73b8b518139f)
