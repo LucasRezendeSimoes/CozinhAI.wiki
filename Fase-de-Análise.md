@@ -27,4 +27,6 @@
 # 3 - Classifique os serviços candidatos e apresente as camadas de serviços.
 
 # 4 - Faça uma análise de gaps, levando em consideração os serviços e as operações candidatas.
-Não teremos pois não reutilizaremos nada
+|Serviço Candidato | Operação Candidata | Cenário de Reuso |
+|-|-|-|
+| Web Scraper | Obter dados da receita em site web | Operação não existente|
