@@ -87,7 +87,11 @@ Total com riscos e Reuniões: 18 dias trabalhados (15 dias Sprint1, 3 dias Reuni
     - Quando: Usuário clica na aba de lista de compras.
     - Então: O aplicativo mostrará uma mensagem alertando o usuário que a lista está vazia.
 
-
+# 3 - Backlog  
+### HU01: Registro de Ingredientes e Recomendação de Receitas  
+### HU02: Procura de Receitas por Ingrediente  
+### HU03: Procura de Receitas por Categoria  
+### HU05: Lista de Compras  
 # 4 - Estimativa de riscos
 ### Projeto
 * Risco 1 - Receitas imprecisas/incompletas/incorretas.
