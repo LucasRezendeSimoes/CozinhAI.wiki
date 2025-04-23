@@ -1,4 +1,4 @@
- As Is/To Be: https://drive.google.com/file/d/1sl1kdJhoJCRY-mcKWz_bmJ9-z_4tOWPw/view?usp=sharing  
+As Is/To Be: https://drive.google.com/file/d/1sl1kdJhoJCRY-mcKWz_bmJ9-z_4tOWPw/view?usp=sharing  
 
 Serviço Usuário  
 Serviço Busca por Receitas  
@@ -11,9 +11,10 @@ Serviço Gerenciar Ingredientes em casa
   ### A adicionar: Imagem dos esquemas de mensagens de todos os serviços  
 # 2. Especificar as interfaces dos serviços.
   ### A adicionar: Imagem das interfaces de todos os serviços
-# 3. Especificar as Políticas e SLAs de cada serviço. (Mistura de RNF e RN?)
+# 3. Especificar as Políticas e SLAs de cada serviço.   
   ### Usuário   
-
+  - Usuário precisa de conexão à internet para utilizar o aplicativo
+  - 
   ### Busca por Receitas
   - Serviço recomenda receitas baseadas nos ingredientes cadastrados.  
   - Serviço mostra apenas receitas presentes no banco de dados.  
