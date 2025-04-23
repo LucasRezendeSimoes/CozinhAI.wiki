@@ -1,3 +1,10 @@
+Serviço Usuário
+Serviço Busca por Receitas
+Serviço Extrair Receitas de sites Web
+Serviço Comunicação com API
+Serviço Gerenciar Lista de Compras
+Serviço Gerenciar Ingredientes em casa
+
 # 1. Especificar os esquemas de mensagens dos serviços
   ### A adicionar: Imagem dos esquemas de mensagens de todos os serviços  
 # 2. Especificar as interfaces dos serviços.
