@@ -3,7 +3,7 @@
 # 2. Especificar as interfaces dos serviços.
   ### A adicionar: Imagem das interfaces de todos os serviços
 # 3. Especificar as Políticas e SLAs de cada serviço.
-  ###Usuário   
-  ###Procurar Receitas  
-  ###Web Scraper
+  ### Usuário   
+  ### Procurar Receitas  
+  ### Web Scraper
 # 4. Elaborar os diagramas de realização de cada serviço.
