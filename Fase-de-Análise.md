@@ -17,7 +17,7 @@
 | +Obter Categorias | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras |
 
 # 2 - Serviços Candidatos  
-![image](https://github.com/user-attachments/assets/42406496-5508-483c-a76a-59fa9d6131d8)
+![image](https://github.com/user-attachments/assets/cf7339a4-25ee-4fe5-af15-806784900e88)
 
 # 3 - Camadas de Serviços.
 ![image](https://github.com/user-attachments/assets/791723a7-99f2-4e30-90a6-55f6b9e3c4d9)
