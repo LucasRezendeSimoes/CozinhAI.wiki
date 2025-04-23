@@ -25,10 +25,10 @@
 # 4 - Análise de Gaps
 |Serviço Candidato | Operação Candidata | Cenário de Reuso |
 |-|-|-|
-| Serviço Usuário | Obter lista de receitas | Operação não existente |
-| Serviço Usuário | Obter dados da receita selecionada | Operação não existente |
-| Serviço Usuário | Obter Gerenciar Lista de Compras | Operação não existente |
-| Serviço Usuário | Obter Ingredientes Registrados | Operação não existente |
+| Serviço Usuário | Inserir Usuário | Operação não existente |
+| Serviço Usuário | Atualizar Usuário | Operação não existente |
+| Serviço Usuário | Deletar Usuário | Operação não existente |
+| Serviço Usuário | Obter Usuário | Operação não existente |
 | Serviço Busca por Receitas| Obter lista de receitas | Operação não existente |
 | Serviço Busca por Receitas| Obter dados da receita selecionada | Operação não existente |
 | Serviço Busca por Receitas| Atualizar Quantidades de Ingredientes | Operação não existente |
