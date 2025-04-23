@@ -1,4 +1,9 @@
-1. Especificar os esquemas de mensagens dos serviços
-2. Especificar as interfaces dos serviços.
-3. Especificar as Políticas e SLAs de cada serviço.
-4. Elaborar os diagramas de realização de cada serviço.
+# 1. Especificar os esquemas de mensagens dos serviços
+  ### A adicionar: Imagem dos esquemas de mensagens de todos os serviços  
+# 2. Especificar as interfaces dos serviços.
+  ### A adicionar: Imagem das interfaces de todos os serviços
+# 3. Especificar as Políticas e SLAs de cada serviço.
+  ###Usuário   
+  ###Procurar Receitas
+  ###Web Scraper
+# 4. Elaborar os diagramas de realização de cada serviço.
