@@ -34,11 +34,11 @@
 | Serviço Usuário | Obter dados da receita selecionada | Operação não existente |
 | Serviço Usuário | Obter Gerenciar Lista de Compras | Operação não existente |
 | Serviço Usuário | Obter Ingredientes Registrados | Operação não existente |
-| Serviço Procurar Receitas| Obter lista de receitas | Operação não existente |
-| Serviço Procurar Receitas| Obter dados da receita selecionada | Operação não existente |
-| Serviço Procurar Receitas| Atualizar Quantidades de Ingredientes | Operação não existente |
-| Serviço Procurar Receitas| Obter Ingredientes | Operação não existente |
-| Serviço Procurar Receitas| Obter Categorias | Operação não existente |
+| Serviço Busca por Receitas| Obter lista de receitas | Operação não existente |
+| Serviço Busca por Receitas| Obter dados da receita selecionada | Operação não existente |
+| Serviço Busca por Receitas| Atualizar Quantidades de Ingredientes | Operação não existente |
+| Serviço Busca por Receitas| Obter Ingredientes | Operação não existente |
+| Serviço Busca por Receitas| Obter Categorias | Operação não existente |
 | Serviço Extrair Receitas de sites Web | Obter dados da receita em site web | Operação não existente |
 | Serviço Comunicação com API | Atualizar Ingredientes | Operação não existente |
 | Serviço Comunicação com API | Atualizar Receitas | Operação não existente |
