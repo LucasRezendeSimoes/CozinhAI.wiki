@@ -32,26 +32,26 @@
 |-|-|-|
 | Serviço Usuário | Obter lista de receitas | Operação não existente |
 | Serviço Usuário | Obter dados da receita selecionada | Operação não existente |
-| Serviço Usuário | Obter lista de compras | Operação não existente |
+| Serviço Usuário | Obter Gerenciar Lista de Compras | Operação não existente |
 | Serviço Usuário | Obter Ingredientes Registrados | Operação não existente |
 | Serviço Procurar Receitas| Obter lista de receitas | Operação não existente |
 | Serviço Procurar Receitas| Obter dados da receita selecionada | Operação não existente |
 | Serviço Procurar Receitas| Atualizar Quantidades de Ingredientes | Operação não existente |
 | Serviço Procurar Receitas| Obter Ingredientes | Operação não existente |
 | Serviço Procurar Receitas| Obter Categorias | Operação não existente |
-| Serviço Web Scraper | Obter dados da receita em site web | Operação não existente |
-| Serviço API | Atualizar Ingredientes | Operação não existente |
-| Serviço API | Atualizar Receitas | Operação não existente |
-| Serviço API | Atualizar Categorias | Operação não existente|
-| Serviço Lista de Compras | Inserir Ingrediente por seleção | Operação não existente |
-| Serviço Lista de Compras | Inserir Ingrediente por digitação | Operação não existente |
-| Serviço Lista de Compras | Atualizar Quantidades de Ingredientes | Operação não existente |
-| Serviço Lista de Compras | Obter Ingredientes | Operação não existente |
-| Serviço Lista de Compras | Obter Categorias | Operação não existente |
-| Serviço Registrar Ingredientes | Inserir Ingrediente por seleção | Operação não existente |
-| Serviço Registrar Ingredientes | Inserir Ingrediente por digitação | Operação não existente |
-| Serviço Registrar Ingredientes | Inserir Ingrediente por código de barra | Operação não existente |
-| Serviço Registrar Ingredientes | Atualizar Quantidades de Ingredientes | Operação não existente |
-| Serviço Registrar Ingredientes | Obter Ingredientes Registrados | Operação não existente |
-| Serviço Registrar Ingredientes | Obter Ingredientes | Operação não existente |
-| Serviço Registrar Ingredientes | Obter Categorias | Operação não existente |
+| Serviço Extrair Receitas de sites Web | Obter dados da receita em site web | Operação não existente |
+| Serviço Comunicação com API | Atualizar Ingredientes | Operação não existente |
+| Serviço Comunicação com API | Atualizar Receitas | Operação não existente |
+| Serviço Comunicação com API | Atualizar Categorias | Operação não existente|
+| Serviço Gerenciar Lista de Compras | Inserir Ingrediente por seleção | Operação não existente |
+| Serviço Gerenciar Lista de Compras | Inserir Ingrediente por digitação | Operação não existente |
+| Serviço Gerenciar Lista de Compras | Atualizar Quantidades de Ingredientes | Operação não existente |
+| Serviço Gerenciar Lista de Compras | Obter Ingredientes | Operação não existente |
+| Serviço Gerenciar Lista de Compras | Obter Categorias | Operação não existente |
+| Serviço Gerenciar Ingredientes em casa | Inserir Ingrediente por seleção | Operação não existente |
+| Serviço Gerenciar Ingredientes em casa | Inserir Ingrediente por digitação | Operação não existente |
+| Serviço Gerenciar Ingredientes em casa | Inserir Ingrediente por código de barra | Operação não existente |
+| Serviço Gerenciar Ingredientes em casa | Atualizar Quantidades de Ingredientes | Operação não existente |
+| Serviço Gerenciar Ingredientes em casa | Obter Ingredientes Registrados | Operação não existente |
+| Serviço Gerenciar Ingredientes em casa | Obter Ingredientes | Operação não existente |
+| Serviço Gerenciar Ingredientes em casa | Obter Categorias | Operação não existente |
