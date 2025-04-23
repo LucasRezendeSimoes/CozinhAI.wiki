@@ -9,19 +9,25 @@ Serviço Gerenciar Ingredientes em casa
   ### A adicionar: Imagem dos esquemas de mensagens de todos os serviços  
 # 2. Especificar as interfaces dos serviços.
   ### A adicionar: Imagem das interfaces de todos os serviços
-# 3. Especificar as Políticas e SLAs de cada serviço.
+# 3. Especificar as Políticas e SLAs de cada serviço. (Mistura de RNF e RN?)
   ### Usuário   
+
   ### Busca por Receitas
-  - Aplicativo recomenda receitas baseadas nos ingredientes cadastrados.  
-  - Apenas receitas presentes no banco de dados serão recomendadas.  
+  - Serviço recomenda receitas baseadas nos ingredientes cadastrados.  
+  - Serviço mostra apenas receitas presentes no banco de dados.  
+
   ### Extrair Receitas de sites Web  
+  - A extração das receitas acontece em intervalos programados  
 
   ### Gerenciar Lista de Compras
+  - O usuário pode criar uma lista de compras com ingredientes que não estão cadastrados.
 
   ### Comunicação com API  
+  - API deve ter tempo de resposta de no máximo 5 segundos.  
+  - API deve estar disponível 24/7.  
 
   ### Gerenciar Ingredientes em casa  
-  - O usuário pode registrar os próprios ingredientes
-  - O usuário deve escanear um código de barras para registrar um ingrediente pela câmera
+  - O usuário pode registrar os próprios ingredientes.  
+  - O usuário deve escanear um código de barras para registrar um ingrediente pela câmera.  
 
 # 4. Elaborar os diagramas de realização de cada serviço.
