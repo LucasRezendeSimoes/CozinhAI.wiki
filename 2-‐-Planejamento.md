@@ -61,7 +61,7 @@
 ### HU03: Procura de Receitas por Categoria  
 ### HU05: Lista de Compras  
 
-# Estimativa
+# Estimativas de complexidade, esforço, prazo e custo
 
 Estimativas de complexidade  
 
@@ -90,13 +90,13 @@ Tipos de Manipulação:  Ler Lista de Compras, Atualizar Lista de Compras, Criar
 | UC02: Procurar Receitas | 3+2 | 1  | 3  | 3  | 12 | 1 | 12 | 18 | 6 |
 | UC03: Gerenciar lista de compras | 3+2 | 1  | 2  | 3  | 11 | 1 | 11 | 18 | 5.5 |  
 
-### Estimativas de Esforço
+### Estimativas de esforço, prazo e custo
 
 Total: 17.5 PUCS, 350 horas a R$70,00/h com 4 desenvolvedores, 11 (10.937) dias trabalhados, R$24.640,00 em custos    
 Total com riscos: 14 dias trabalhados (120% original), arredondado para 15 dias, R$33.600,00 em custos  
 Total com riscos e Reuniões: 18 dias trabalhados (15 dias Sprint1, 3 dias Reuniões), R$40.320,00 em custos    
 
-# Riscos
+# Identificação riscos de projeto
 
 ## Projeto
 * Risco 1 - Receitas imprecisas/incompletas/incorretas.
