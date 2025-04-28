@@ -46,8 +46,8 @@
 * **Responsável:** Murilo e Rodrigo
 
 # 3 - Regras para organização dos IC's
-Componentes desenvolvidos fora de plataformas online estão organizadas em pastas no repositório. Todas as outras estão com seus históricos salvos nas ferramentas utilizadas (google docs, drawio, etc.)
-Componentes desenvolvidos na Wiki do Github tem suas versões salvas como revisões.
+Componentes desenvolvidos fora de plataformas online estão organizadas em pastas no repositório. Todas as outras estão com seus históricos salvos nas ferramentas utilizadas (google docs, drawio, etc.)  
+Componentes desenvolvidos na Wiki do Github tem suas versões salvas como revisões.  
 Os componentes práticos do projeto serão organizados em pastas no repositório, divididos em aplicativo, API e aplicação web scraper.
 
 # 4 - Regras para o controle de mudanças e de versionamento dos IC's  
