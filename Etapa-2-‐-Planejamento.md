@@ -1,4 +1,4 @@
-# Escopo
+
 ## Histórias de Usuário
 ### HU01
 - HU01 - Como interessado em culinária, eu quero encontrar receitas que contém ingredientes que já possuo, para cozinhar.
