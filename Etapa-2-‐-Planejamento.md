@@ -159,3 +159,57 @@ Total com riscos e Reuniões: 18 dias trabalhados (15 dias Sprint1, 3 dias Reuni
 # Quadro Kanban
 ![image](https://github.com/user-attachments/assets/043dd2f4-d4d6-43fb-8772-f1497fb74a78)
 https://trello.com/b/m0X8sLbb/cozinhai
+
+# Itens de configuração (IC's) e Diretrizes para identificação
+## GitHub
+* **Características:** Repositório, Wiki, Arquivos.
+* **Descrição:** O GitHub é um repositório onde a equipe armazena as informações do projeto e explicamos na wiki o passo a passo de cada parte do projeto.
+* **Responsável:** Equipe
+
+## Canvas
+* **Características:** Justificativas, Obj SMART, Benefícios, Produto, Requisitos, Stakeholders, Equipe, Premissas, Grupo de Entregas, Restrições, Riscos, Linha do tempo, Custos.
+* **Descrição:** O Canvas é uma maneira de organizar e resumir as informações do projeto para os interessados.
+* **Responsável:** Equipe
+
+## Kanban
+* **Características:** Histórias de usuário, Afazeres, Fazendo, Feito.
+* **Descrição:** Maneira de organizar para equipe os afazeres que já estão feitos ou em desenvolvimento.
+* **Responsável:** Fernando, Lucas e Murilo
+
+## Cronograma
+* **Características:** Dias, Preços, Equipe.
+* **Descrição:** Gráfico que mostra o plano de desenvolvimento do projeto.
+* **Responsável:** Rodrigo
+
+## AS-IS
+* **Características:** Fluxograma.
+* **Descrição:** O projeto de maneira simplificada e com problemas ocorrendo.
+* **Responsável:** Rodrigo
+
+## TO-BE
+* **Características:** Fluxograma.
+* **Descrição:** O projeto com os problemas do AS-IS resolvidos e de maneira melhorada.
+* **Responsável:** Equipe
+
+## Diagrama de Casos de Uso
+* **Características:** Atores, Requisitos funcionais, Aplicativo.
+* **Descrição:** Gráfico que mostra o que um usuário pode realizar enquanto interage com o sistema.
+* **Responsável:** Murilo e Rodrigo
+
+## Requisitos Não Funcionais
+* **Características:** Informações do projeto.
+* **Descrição:** Possui informações técnicas do projeto, como linguagens, detalhes e etc.
+* **Responsável:** Murilo e Rodrigo
+
+## Regras de Negócio
+* **Características:** Exigências do projeto.
+* **Descrição:** Maneiras como a equipe decidiu que o projeto seguisse.
+* **Responsável:** Murilo e Rodrigo
+
+## Regras para organização dos IC's
+Componentes desenvolvidos fora de plataformas online estão organizadas em pastas no repositório. Todas as outras estão com seus históricos salvos nas ferramentas utilizadas (google docs, drawio, etc.)  
+Componentes desenvolvidos na Wiki do Github tem suas versões salvas como revisões nas páginas relacionadas às entregas.  
+Os componentes práticos do projeto serão organizados em pastas no repositório, divididos em aplicativo, API e aplicação web scraper.
+
+## Regras para o controle de mudanças e de versionamento dos IC's  
+Utiliza as ferramentas já presentes no GitHub para fazer o controle de mudanças e versionamento, onde apenas pessoas autorizadas podem editar arquivos, e são salvas mudanças com data e usuário responsável por estas
