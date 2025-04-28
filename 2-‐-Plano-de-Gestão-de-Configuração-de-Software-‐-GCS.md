@@ -39,7 +39,7 @@ Itens de configuração: coisas que mudamos e progredimos ao decorrer do desenvo
 * **Descrição:** O projeto com os problemas do AS-IS resolvidos e de maneira melhorada.
 * **Responsável:** Equipe
 
-### Diagrama de Casos de usuário
+### Diagrama de Casos de Uso
 * **Características:** Atores, Requisitos funcionais, Aplicativo.
 * **Descrição:** Gráfico que mostra o que um usuário pode realizar enquanto interage com o sistema.
 * **Responsável:** Murilo e Rodrigo
