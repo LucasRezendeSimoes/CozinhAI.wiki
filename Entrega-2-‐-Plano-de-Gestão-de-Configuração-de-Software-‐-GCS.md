@@ -51,7 +51,7 @@ Componentes desenvolvidos na Wiki do Github tem suas versões salvas como revis�
 Os componentes práticos do projeto serão organizados em pastas no repositório, divididos em aplicativo, API e aplicação web scraper.
 
 # 4 - Regras para o controle de mudanças e de versionamento dos IC's  
-Utiliza as ferramentas já presentes no GitHub para fazer o controle de mudanças e versionamento, onde apenas pessoas autorizadas podem editar arquivos, e são salvas mudanças com data e usuário responsável por estas
+Utiliza as ferramentas já presentes no GitHub para fazer o controle de mudanças e versionamento, onde apenas pessoas autorizadas podem editar arquivos, e são salvas mudanças com data e usuário responsável por estas. Para ter acesso às versões dos arquivos desenvolvidos em plataformas online, é necessário autorização.  
 
 # Plano de Gestão de Configuração de Software (GCS)
 ![image](https://github.com/user-attachments/assets/3083d524-d99d-4394-9cf5-c8e0d6c989e1)
