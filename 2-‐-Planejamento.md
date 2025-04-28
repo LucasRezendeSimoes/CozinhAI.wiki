@@ -63,6 +63,41 @@
 
 # Estimativa
 
+Estimativas de complexidade  
+
+- **UC01 - Registrar Ingredientes:**  
+Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
+Regras de negócio: RN01: O usuário pode registrar os próprios ingredientes  
+RN04: O usuário deve escanear um código de barras para registrar um ingrediente pela câmera  
+Entidades:  Ingredientes Registrados, Ingredientes  
+Tipos de Manipulação:  Ler os ingredientes registrados, Atualizar Ingredientes Registrados, Criar Ingredientes Registrados  
+
+- **UC02 - Procurar Receitas:**  
+Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
+Regras de negócio: RN02: Apenas receitas presentes no banco de dados serão recomendadas.  
+Entidades:  Ingredientes Selecionados, Categorias Selecionadas, Ingredientes Registrados, Receitas  
+Tipos de Manipulação:  Ler Receitas, Atualizar Ingredientes Registrados  
+
+- **UC03 - Gerenciar lista de compras:**  
+Tipos de Interação:  Usuário interagindo pela interface gráfica, e uma API acessada interagindo através da rede (TCP/IP)  
+Regras de negócio: RN03: O usuário pode criar uma lista de compras com ingredientes que não estão cadastrados.  
+Entidades:  Ingredientes Registrados, Lista de Compras, Ingredientes  
+Tipos de Manipulação:  Ler Lista de Compras, Atualizar Lista de Compras, Criar Lista de Compras, Atualizar Ingredientes Registrados  
+
+| UC   | Tipos de interação | Regras de negócio | Entidades | Tipos de manipulação | Total PNAs | Coeficiente | PA | DA | PUC |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| UC01: Registrar Ingredientes | 3+2 | 2  | 2  | 3  | 12  | 1 | 12 | 18 | 6 |
+| UC02: Procurar Receitas | 3+2 | 1  | 3  | 3  | 12 | 1 | 12 | 18 | 6 |
+| UC03: Gerenciar lista de compras | 3+2 | 1  | 2  | 3  | 11 | 1 | 11 | 18 | 5.5 |  
+
+### Estimativas de Esforço
+
+Total: 17.5 PUCS, 350 horas a R$70,00/h com 4 desenvolvedores, 11 (10.937) dias trabalhados, R$24.640,00 em custos    
+Total com riscos: 14 dias trabalhados (120% original), arredondado para 15 dias, R$33.600,00 em custos  
+Total com riscos e Reuniões: 18 dias trabalhados (15 dias Sprint1, 3 dias Reuniões), R$40.320,00 em custos    
+
+# Riscos
+
 ## Projeto
 * Risco 1 - Receitas imprecisas/incompletas/incorretas.
 * Risco 2 - Atualizações em sites de receita, implementando medidas anti web scraping, necessitando retrabalho para adquirir novas receitas.
@@ -117,3 +152,10 @@
 | Risco 7  | - | Membros multifuncionais | Remanejar tarefas |
 | Risco 8  | - | Membros multifuncionais | - |
 | Risco 9  | Marketing | Coletar feedback dos usuários | - |
+
+# Cronograma
+![Screenshot_2503](https://github.com/user-attachments/assets/50425b9d-5db5-439b-85d1-73b8b518139f)
+
+# Quadro Kanban
+![image](https://github.com/user-attachments/assets/043dd2f4-d4d6-43fb-8772-f1497fb74a78)
+https://trello.com/b/m0X8sLbb/cozinhai
