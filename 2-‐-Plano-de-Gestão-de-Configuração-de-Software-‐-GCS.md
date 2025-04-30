@@ -47,8 +47,16 @@
 
 # 3 - Regras para organização dos IC's
 Componentes desenvolvidos fora de plataformas online estão organizadas em pastas no repositório. Todas as outras estão com seus históricos salvos nas ferramentas utilizadas (google docs, drawio, etc.)  
-Componentes desenvolvidos na Wiki do Github tem suas versões salvas como revisões nas páginas relacionadas às entregas e à engenharia.  
+Componentes desenvolvidos na Wiki do Github tem suas versões salvas como revisões nas páginas relacionadas às entregas de gestão e de engenharia.
 Os componentes práticos do projeto serão organizados em pastas no repositório, divididos em aplicativo, API e aplicação web scraper.
+## Entregas de Gestão
+- [Canvas](https://github.com/LucasRezendeSimoes/CozinhAI/tree/main/Iniciar)
+- [Itens de configuração](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/2-%E2%80%90-Plano-de-Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-de-Software-%E2%80%90-GCS)
+- [Escopo, riscos, complexidade, estimativas, cronograma, backlog da sprint e quadro kanban](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/3-%E2%80%90-Planejamento)
+## Entregas de Engenharia
+- [Diagramas de processos As Is, To Be e casos de uso](https://github.com/LucasRezendeSimoes/CozinhAI/tree/main/Planejamento/Versionamento)
+- [Modelos de processos As Is, To Be, casos de uso, regras de negócio e requisitos não funcionais](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Fase-de-Modelagem)
+- [Operações candidatas a serviços, serviços candidatos e análise de gaps](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Fase-de-An%C3%A1lise)
 
 # 4 - Regras para o controle de mudanças e de versionamento dos IC's  
 Utiliza as ferramentas já presentes no GitHub para fazer o controle de mudanças e versionamento, onde apenas pessoas autorizadas podem editar arquivos, e são salvas mudanças com data e usuário responsável por estas. Para ter acesso às versões dos arquivos desenvolvidos em plataformas online, é necessário autorização.  
