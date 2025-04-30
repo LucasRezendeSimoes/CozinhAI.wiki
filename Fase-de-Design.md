@@ -25,7 +25,7 @@ Serviço Gerenciar Ingredientes em casa
   ### Gerenciar Lista de Compras
   - O usuário pode criar uma lista de compras com ingredientes que não estão cadastrados.
 
-  ### Comunicação com API  
+  ### API  
   - API deve ter tempo de resposta de no máximo 5 segundos.  
   - API deve estar disponível 24/7.  
 
