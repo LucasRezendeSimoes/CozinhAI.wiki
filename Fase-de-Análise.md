@@ -25,10 +25,6 @@
 # 4 - Análise de Gaps
 |Serviço Candidato | Operação Candidata | Cenário de Reuso |
 |-|-|-|
-| Serviço Usuário | Inserir Usuário | Operação não existente |
-| Serviço Usuário | Atualizar Usuário | Operação não existente |
-| Serviço Usuário | Deletar Usuário | Operação não existente |
-| Serviço Usuário | Obter Usuário | Operação não existente |
 | Serviço Busca por Receitas| Inserir parametros de procura | Operação não existente |
 | Serviço Busca por Receitas| Obter resultados de procura | Operação não existente |
 | Serviço Extrair Receitas de sites Web | Obter dados da receita em site web | Operação não existente |
