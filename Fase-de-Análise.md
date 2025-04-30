@@ -29,24 +29,14 @@
 | Serviço Usuário | Atualizar Usuário | Operação não existente |
 | Serviço Usuário | Deletar Usuário | Operação não existente |
 | Serviço Usuário | Obter Usuário | Operação não existente |
-| Serviço Busca por Receitas| Obter lista de receitas | Operação não existente |
-| Serviço Busca por Receitas| Obter dados da receita selecionada | Operação não existente |
-| Serviço Busca por Receitas| Atualizar Quantidades de Ingredientes | Operação não existente |
-| Serviço Busca por Receitas| Obter Ingredientes | Operação não existente |
-| Serviço Busca por Receitas| Obter Categorias | Operação não existente |
+| Serviço Busca por Receitas| Inserir parametros de procura | Operação não existente |
+| Serviço Busca por Receitas| Obter resultados de procura | Operação não existente |
 | Serviço Extrair Receitas de sites Web | Obter dados da receita em site web | Operação não existente |
 | Serviço Comunicação com API | Atualizar Ingredientes | Operação não existente |
 | Serviço Comunicação com API | Atualizar Receitas | Operação não existente |
 | Serviço Comunicação com API | Atualizar Categorias | Operação não existente|
-| Serviço Gerenciar Lista de Compras | Inserir Ingrediente por seleção | Operação não existente |
-| Serviço Gerenciar Lista de Compras | Inserir Ingrediente por digitação | Operação não existente |
-| Serviço Gerenciar Lista de Compras | Atualizar Quantidades de Ingredientes | Operação não existente |
-| Serviço Gerenciar Lista de Compras | Obter Ingredientes | Operação não existente |
-| Serviço Gerenciar Lista de Compras | Obter Categorias | Operação não existente |
-| Serviço Gerenciar Ingredientes em casa | Inserir Ingrediente por seleção | Operação não existente |
-| Serviço Gerenciar Ingredientes em casa | Inserir Ingrediente por digitação | Operação não existente |
-| Serviço Gerenciar Ingredientes em casa | Inserir Ingrediente por código de barra | Operação não existente |
-| Serviço Gerenciar Ingredientes em casa | Atualizar Quantidades de Ingredientes | Operação não existente |
-| Serviço Gerenciar Ingredientes em casa | Obter Ingredientes Registrados | Operação não existente |
-| Serviço Gerenciar Ingredientes em casa | Obter Ingredientes | Operação não existente |
-| Serviço Gerenciar Ingredientes em casa | Obter Categorias | Operação não existente |
+| Serviço Gerenciar Listas | Inserir Ingrediente por seleção | Operação não existente |
+| Serviço Gerenciar Listas | Inserir Ingrediente por digitação | Operação não existente |
+| Serviço Gerenciar Listas | Inserir Ingrediente por código de barra | Operação não existente |
+| Serviço Gerenciar Listas | Atualizar Lista | Operação não existente |
+| Serviço Gerenciar Listas | Obter Lista | Operação não existente |
