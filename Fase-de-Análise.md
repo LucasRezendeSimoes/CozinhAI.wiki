@@ -33,6 +33,7 @@
 | Serviço API | Atualizar Categorias | Operação não existente|
 | Serviço API | Obter Ingredientes | Operação não existente|
 | Serviço API | Obter Receitas | Operação não existente|
+| Serviço API | Obter Categorias | Operação não existente|
 | Serviço Gerenciar Listas | Inserir Ingrediente por seleção | Operação não existente |
 | Serviço Gerenciar Listas | Inserir Ingrediente por digitação | Operação não existente |
 | Serviço Gerenciar Listas | Inserir Ingrediente por código de barra | Operação não existente |
