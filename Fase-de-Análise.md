@@ -1,18 +1,18 @@
 # 1 - Operações Candidatas  
 |Operação Candidata| Modelo To Be | Casos de Uso |
 |-|-|-|
-| +Inserir Ingrediente por seleção | Registrar Ingredientes | Registrar Ingredientes|
-| +Inserir Ingrediente por digitação | Registrar Ingredientes | Registrar Ingredientes |
+| +Inserir Ingrediente por seleção | Registrar Ingredientes/Gerenciar Lista de Compras | Registrar Ingredientes/Gerenciar Lista de Compras|
+| +Inserir Ingrediente por digitação | Registrar Ingredientes/Gerenciar Lista de Compras | Registrar Ingredientes/Gerenciar Lista de Compras |
 | +Inserir Ingrediente por código de barra | Registrar Ingredientes | Registrar Ingredientes |
-| +Atualizar Quantidades de Ingredientes | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras |
-| +Obter Ingredientes e Quantidades cadastradas | Procurar Receitas | Procurar Receitas |
-| +Obter lista de receitas | Procurar Receitas | Procurar Receitas |
-| +Obter dados da receita selecionada | Procurar Receitas | Procurar Receitas |
+| +Atualizar Lista | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras |
+| +Inserir parametros de procura | Procurar Receitas | Procurar Receitas |
+| +Obter resultados de procura | Procurar Receitas | Procurar Receitas |
+| +Obter Receitas | Procurar Receitas | Procurar Receitas |
 | +Obter dados da receita em site web | Atualizar Informações | - |
 | +Atualizar Ingredientes | Atualizar Informações | - |
 | +Atualizar Receitas | Atualizar Informações | - |
 | +Atualizar Categorias | Atualizar Informações | - |
-| +Obter lista de compras | Gerenciar Lista de Compras | Gerenciar Lista de Compras |
+| +Obter Lista | Gerenciar Lista de Compras/Registrar Ingredientes| Gerenciar Lista de Compras/Registrar Ingredientes |
 | +Obter Ingredientes | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras |
 | +Obter Categorias | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras |
 
