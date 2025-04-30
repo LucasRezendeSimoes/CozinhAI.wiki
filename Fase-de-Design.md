@@ -22,14 +22,11 @@ Serviço Gerenciar Ingredientes em casa
   ### Extrair Receitas de sites Web  
   - A extração das receitas acontece em intervalos programados  
 
-  ### Gerenciar Lista de Compras
-  - O usuário pode criar uma lista de compras com ingredientes que não estão cadastrados.
-
   ### API  
   - API deve ter tempo de resposta de no máximo 5 segundos.  
   - API deve estar disponível 24/7.  
 
-  ### Gerenciar Ingredientes em casa  
+  ### Gerenciar Listas 
   - O usuário pode registrar os próprios ingredientes.  
   - O usuário deve escanear um código de barras para registrar um ingrediente pela câmera.  
 
