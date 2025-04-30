@@ -32,9 +32,9 @@
 | Serviço Busca por Receitas| Inserir parametros de procura | Operação não existente |
 | Serviço Busca por Receitas| Obter resultados de procura | Operação não existente |
 | Serviço Extrair Receitas de sites Web | Obter dados da receita em site web | Operação não existente |
-| Serviço Comunicação com API | Atualizar Ingredientes | Operação não existente |
-| Serviço Comunicação com API | Atualizar Receitas | Operação não existente |
-| Serviço Comunicação com API | Atualizar Categorias | Operação não existente|
+| Serviço API | Atualizar Ingredientes | Operação não existente |
+| Serviço API | Atualizar Receitas | Operação não existente |
+| Serviço API | Atualizar Categorias | Operação não existente|
 | Serviço Gerenciar Listas | Inserir Ingrediente por seleção | Operação não existente |
 | Serviço Gerenciar Listas | Inserir Ingrediente por digitação | Operação não existente |
 | Serviço Gerenciar Listas | Inserir Ingrediente por código de barra | Operação não existente |
