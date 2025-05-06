@@ -75,7 +75,7 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 
 # Fase de analise
 
-# Operações Candidatas  
+## Operações Candidatas  
 |Operação Candidata| Modelo To Be | Casos de Uso |
 |-|-|-|
 | +Inserir Ingrediente por seleção | Registrar Ingredientes/Gerenciar Lista de Compras | Registrar Ingredientes/Gerenciar Lista de Compras|
@@ -93,13 +93,13 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 | +Obter Ingredientes | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras |
 | +Obter Categorias | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras |
 
-# Serviços Candidatos  
+## Serviços Candidatos  
 ![image](https://github.com/user-attachments/assets/b1c45837-04a1-4a26-9990-a2b5b4b1cb56)
 
-# 3 - Camadas de Serviços.
+## Camadas de Serviços.
 ![image](https://github.com/user-attachments/assets/4540e1c2-de77-4a68-9f92-62bdcc9a7bc9)
 
-# Análise de Gaps
+## Análise de Gaps
 |Serviço Candidato | Operação Candidata | Cenário de Reuso |
 |-|-|-|
 | Serviço Busca por Receitas| Inserir parametros de procura | Operação não existente |
@@ -116,7 +116,6 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 | Serviço Gerenciar Listas | Inserir Ingrediente por código de barra | Operação não existente |
 | Serviço Gerenciar Listas | Atualizar Lista | Operação não existente |
 | Serviço Gerenciar Listas | Obter Lista | Operação não existente |
-
 
 # Fase de design
 
