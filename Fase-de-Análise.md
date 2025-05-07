@@ -4,8 +4,6 @@
 | +Inserir Ingrediente por seleção | Registrar Ingredientes/Gerenciar Lista de Compras | Registrar Ingredientes/Gerenciar Lista de Compras|
 | +Inserir Ingrediente por digitação | Registrar Ingredientes/Gerenciar Lista de Compras | Registrar Ingredientes/Gerenciar Lista de Compras |
 | +Inserir Ingrediente por código de barra | Registrar Ingredientes | Registrar Ingredientes |
-| +Atualizar Lista | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras |
-| +Inserir parametros de procura | Procurar Receitas | Procurar Receitas |
 | +Obter resultados de procura | Procurar Receitas | Procurar Receitas |
 | +Obter Receitas | Procurar Receitas | Procurar Receitas |
 | +Obter dados da receita em site web | Atualizar Informações | - |
@@ -17,15 +15,14 @@
 | +Obter Categorias | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras |
 
 # 2 - Serviços Candidatos  
-![image](https://github.com/user-attachments/assets/b1c45837-04a1-4a26-9990-a2b5b4b1cb56)
+![image](https://github.com/user-attachments/assets/dc5b01ef-3a94-4bd0-9164-b2fb49631874)
 
 # 3 - Camadas de Serviços.
-![image](https://github.com/user-attachments/assets/4540e1c2-de77-4a68-9f92-62bdcc9a7bc9)
+![image](https://github.com/user-attachments/assets/cc1b9713-d888-4cc8-9270-879694bed7bb)
 
 # 4 - Análise de Gaps
 |Serviço Candidato | Operação Candidata | Cenário de Reuso |
 |-|-|-|
-| Serviço Busca por Receitas| Inserir parametros de procura | Operação não existente |
 | Serviço Busca por Receitas| Obter resultados de procura | Operação não existente |
 | Serviço Extrair Receitas de sites Web | Obter dados da receita em site web | Operação não existente |
 | Serviço API | Atualizar Ingredientes | Operação não existente |
