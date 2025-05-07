@@ -49,8 +49,20 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 | Ator | Usuário |
 | Pré-Condição | Estar com o aplicativo aberto |
 | Pós-Condição | - |
-| Fluxo Principal | 1. O usuário seleciona a opção de lista de compras no menu principal. <br> 2. O aplicativo retorna um menu drop-down com os diferentes ingredientes e o botão “Visualizar Lista”. <br>3. O usuário adiciona ingredientes e as quantidades mínimas desejadas na lista de compras. <br>4. O usuário seleciona “Salvar” para salvar a lista de compras. <br>5. O aplicativo retorna a lista de compras e um botão “Comprei!”. <br>6. O usuário seleciona o botão “Comprei!”. <br>7. O aplicativo incrementa os ingredientes presentes na lista no seu registro de ingredientes. |
-| Fluxo Alternativo | 1. O usuário seleciona a aba de lista de compras no menu principal. <br> 2. O aplicativo retorna um menu drop-down com os diferentes ingredientes e o botão “Visualizar Lista”. <br>3. O usuário seleciona o botão “Visualizar Lista”. <br>4. O aplicativo retorna a lista de compras e um botão “Comprei!”. <br>5. O usuário seleciona o botão “Comprei!“. <br>6. O aplicativo incrementa os ingredientes presentes na lista no seu registro de ingredientes e manda uma mensagem de confirmação. |
+| Fluxo Principal | 1. O Aplicativo apresenta ao usuário uma lista com os ingredientes cadastrados (se houverem) e um menu com os botões "Adicionar à Lista", "Remover da Lista" e "Sair" <br>2. O usuário seleciona a opção "Adicionar à Lista". <br>3. O aplicativo requisita os ingredientes do banco de dados e apresenta-os em um menu drop-down ao usuário, junto a um botão escrito "Adicionar Ingrediente Específico".<br>4. O cliente seleciona um dos ingredientes do menu drop-down.<br>5. O cliente digita a quantidade do ingrediente que será adicionado à lista de compras e confirma.<br>6. O aplicativo atualiza a lista de compras, adicionando o ingrediente e sua quantidade à lista de compras.<br>7. Retornar para o passo 1.|
+| Fluxo alternativo (Adicionar ingrediente específico) | 1. O Aplicativo apresenta ao usuário uma lista com os ingredientes cadastrados (se houverem) e um menu com os botões "Adicionar à Lista", "Remover da Lista" e "Sair"<br>2. O usuário seleciona a opção "Adicionar à Lista".<br>3. O aplicativo requisita os ingredientes do banco de dados e apresenta-os em um menu drop-down ao usuário, junto a um botão escrito "Adicionar Ingrediente Específico".<br>4. O cliente seleciona a opção "Adicionar Ingrediente Específico".<br>5. O cliente digita o nome do ingrediente a ser adicionado à lista de compras.<br>6. O cliente digita a quantidade do ingrediente que será adicionado à lista de compras e confirma.<br>7. O aplicativo atualiza a lista de compras, adicionando o ingrediente e sua quantidade à lista de compras.<br>8. Retornar para o passo 1.|
+| Fluxo alternativo (Remover ingrediente) | 1. O Aplicativo apresenta ao usuário uma lista com os ingredientes cadastrados (se houverem) e um menu com os botões "Adicionar à Lista", "Remover da Lista" e "Sair"<br>2. O usuário seleciona a opção "Remover da Lista".<br>3. O usuário seleciona os ingredientes presentes na lista de compras que deseja remover.<br>4. O usuário digita a quantidade dos ingredientes que serão removidos da lista e confirma.<br>5. O aplicativo atualiza a lista de compras, removendo o ingrediente e sua quantidade da lista de compras e os adicionando aos ingredientes registrados.<br>6. Retornar para o passo 1.|
+|Fluxo alternativo (Sair da lista)|1. O Aplicativo apresenta ao usuário uma lista com os ingredientes cadastrados (se houverem) e um menu com os botões "Adicionar à Lista", "Remover da Lista" e "Sair"<br>2. O usuário seleciona a opção "Sair".<br>3. O processo se encerra. |
+
+### Atualizar Informações
+| Nome | Atualizar Informações |
+| ------------- | ------------- |
+| Descrição | A API atualiza as informações do banco de dados a partir dos dados coletados pelo Web-Scraper |
+| Ator | API |
+| Pré-condição | Web-Scraper possuir informações novas, API estar funcionando |
+| Pós-condição | Dados no banco de dados atualizados |
+| Fluxo Principal | 1. O Web-Scraper envia os dados da receita para a API.<br>2. A API atualiza os dados dos ingredientes.<br>3. A API atualiza os dados das categorias.<br>4. A API atualiza os dados das receitas. |
+| Fluxo Alternativo | - |
 
 ## Especificação das Regras de Negócio
 | RN | Descrição |
