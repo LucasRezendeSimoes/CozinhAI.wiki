@@ -186,5 +186,6 @@ Serviço Gerenciar Ingredientes em casa
   - O usuário deve escanear um código de barras para registrar um ingrediente pela câmera.  
 
 ## Elaborar os diagramas de realização de cada serviço.
+![image](https://github.com/user-attachments/assets/4e0d1219-c642-41f2-99f6-d99fb2b2a6bc)
 
 # Fase de Construção
