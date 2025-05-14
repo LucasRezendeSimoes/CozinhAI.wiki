@@ -12,8 +12,6 @@ Serviço Gerenciar Ingredientes em casa
 # 2. Especificar as interfaces dos serviços.
   ### A adicionar: Imagem das interfaces de todos os serviços
 # 3. Especificar as Políticas e SLAs de cada serviço.   
-  ### Usuário   
-  - Usuário precisa de conexão à internet para utilizar o aplicativo  
 
   ### Busca por Receitas
   - Serviço recomenda receitas baseadas nos ingredientes cadastrados.  
