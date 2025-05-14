@@ -54,6 +54,12 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 | Fluxo alternativo (Remover ingrediente) | 1. O Aplicativo apresenta ao usuário uma lista com os ingredientes cadastrados (se houverem) e um menu com os botões "Adicionar à Lista", "Remover da Lista" e "Sair"<br>2. O usuário seleciona a opção "Remover da Lista".<br>3. O usuário seleciona os ingredientes presentes na lista de compras que deseja remover.<br>4. O usuário digita a quantidade dos ingredientes que serão removidos da lista e confirma.<br>5. O aplicativo atualiza a lista de compras, removendo o ingrediente e sua quantidade da lista de compras e os adicionando aos ingredientes registrados.<br>6. Retornar para o passo 1.|
 |Fluxo alternativo (Sair da lista)|1. O Aplicativo apresenta ao usuário uma lista com os ingredientes cadastrados (se houverem) e um menu com os botões "Adicionar à Lista", "Remover da Lista" e "Sair"<br>2. O usuário seleciona a opção "Sair".<br>3. O processo se encerra. |
 
+| Nome | Apresentar Ingredientes Padrão |
+|---|---|
+| Dados de entrada | requisição, ingredientes presentes no banco de dados |
+| Detalhamento | O aplicativo recebe a requisição do cliente para visualizar a lista.<br>O aplicativo requisita os ingredientes padrão para a API.<br>O aplicativo recebe os ingredientes da API e os retorna ao usuário em um menu.|
+| Dados de saída | Ingredientes Pardão |
+
 ### Atualizar Informações
 | Nome | Atualizar Informações |
 | ------------- | ------------- |
