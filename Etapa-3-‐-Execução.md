@@ -66,6 +66,12 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 | Detalhamento | O aplicativo recebe a requisição do cliente para visualizar a lista.<br>O aplicativo requisita os ingredientes padrão para a API.<br>O aplicativo recebe os ingredientes da API e os retorna ao usuário em um menu.|
 | Dados de saída | Ingredientes Pardão |
 
+| Nome | Atualizar Lista de Compras |
+|---|---|
+| Dados de entrada | Ingredientes, Quantidade |
+| Detalhamento |O aplicativo recebe o ingrediente e a quantidade do usuário.<br>O aplicativo atualiza a lista de compras, adicionando ou removendo o ingrediente escolhido pelo usuário.<br>O aplicativo retorna uma confirmação para o cliente:<br>- Lista atualizada com sucesso.|
+| Dados de saída | Confirmação |
+
 ### Atualizar Informações
 | Nome | Atualizar Informações |
 | ------------- | ------------- |
