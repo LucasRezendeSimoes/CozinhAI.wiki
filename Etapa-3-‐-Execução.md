@@ -163,7 +163,7 @@ Serviço Gerenciar Ingredientes em casa
 ## Especificar os esquemas de mensagens dos serviços
   ![image](https://github.com/user-attachments/assets/40f70ecb-4829-487f-be8c-d37f1c5e2394)
 ## Especificar as interfaces dos serviços.
-  ![image](https://github.com/user-attachments/assets/90211496-fe69-47bc-8044-3e95d4cacdc7)
+  ![image](https://github.com/user-attachments/assets/c67f5a4c-dd03-45cc-bb97-ff4a81c1a149)
 ## Especificar as Políticas e SLAs de cada serviço.   
   ### Usuário   
   - Usuário precisa de conexão à internet para utilizar o aplicativo  
@@ -188,5 +188,9 @@ Serviço Gerenciar Ingredientes em casa
 
 ## Elaborar os diagramas de realização de cada serviço.
 ![image](https://github.com/user-attachments/assets/4e0d1219-c642-41f2-99f6-d99fb2b2a6bc)
+
+![image](https://github.com/user-attachments/assets/744c1244-2131-4998-a224-53c57ad34b08)  
+![image](https://github.com/user-attachments/assets/8ee4d098-548b-4ae0-a836-b2f3fa1bd363)
+![image](https://github.com/user-attachments/assets/d9271690-84e8-44e7-87dc-7dfc1a2c72a9)
 
 # Fase de Construção
