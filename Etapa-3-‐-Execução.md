@@ -125,10 +125,11 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 | +Obter Categorias | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras | Procurar Receitas/Registrar Ingredientes/Gerenciar Lista de Compras |
 
 ## Serviços Candidatos  
-![image](https://github.com/user-attachments/assets/b1c45837-04a1-4a26-9990-a2b5b4b1cb56)
+![image](https://github.com/user-attachments/assets/00efa746-e6c5-4f22-9320-16d77be9e427)
 
 ## Camadas de Serviços.
-![image](https://github.com/user-attachments/assets/4540e1c2-de77-4a68-9f92-62bdcc9a7bc9)
+![image](https://github.com/user-attachments/assets/4540e1c2-de77-4a68-9f92-62bdcc9a7bc9)  
+![image](https://github.com/user-attachments/assets/6f619320-0f42-4397-9926-92c0eb1dcf11)
 
 ## Análise de Gaps
 |Serviço Candidato | Operação Candidata | Cenário de Reuso |
