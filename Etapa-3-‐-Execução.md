@@ -187,13 +187,18 @@ Serviço Gerenciar Ingredientes em casa
   - O usuário deve escanear um código de barras para registrar um ingrediente pela câmera.  
 
 ## Elaborar os diagramas de realização de cada serviço.
-![image](https://github.com/user-attachments/assets/4e0d1219-c642-41f2-99f6-d99fb2b2a6bc)
+<!-- ![image](https://github.com/user-attachments/assets/4e0d1219-c642-41f2-99f6-d99fb2b2a6bc)-->
 
 ### Buscar por receitas
-![image](https://github.com/user-attachments/assets/744c1244-2131-4998-a224-53c57ad34b08)  
+![BPC](https://github.com/user-attachments/assets/6f0bebc0-66fd-4547-bee9-b8f7e5afa2b6)
+<!-- ![image](https://github.com/user-attachments/assets/744c1244-2131-4998-a224-53c57ad34b08)  -->
+
 ### Obter dados de receitas em sites web
-![image](https://github.com/user-attachments/assets/8ee4d098-548b-4ae0-a836-b2f3fa1bd363)
+![RSW](https://github.com/user-attachments/assets/24c7a674-d010-4868-a74c-9e77fcbba0e9)
+<!--![image](https://github.com/user-attachments/assets/8ee4d098-548b-4ae0-a836-b2f3fa1bd363)-->
+
 ### Gerenciar Lista de compras
-![image](https://github.com/user-attachments/assets/d9271690-84e8-44e7-87dc-7dfc1a2c72a9)
+![GL](https://github.com/user-attachments/assets/cb4a1210-c0c8-44fc-9695-ea78b68a9c8f)
+<!-- ![image](https://github.com/user-attachments/assets/d9271690-84e8-44e7-87dc-7dfc1a2c72a9)-->
 
 # Fase de Construção
