@@ -160,9 +160,9 @@ Serviço Gerenciar Lista de Compras
 Serviço Gerenciar Ingredientes em casa  
 
 ## Especificar os esquemas de mensagens dos serviços
-  ### A adicionar: Imagem dos esquemas de mensagens de todos os serviços  
+  ![image](https://github.com/user-attachments/assets/40f70ecb-4829-487f-be8c-d37f1c5e2394)
 ## Especificar as interfaces dos serviços.
-  ### A adicionar: Imagem das interfaces de todos os serviços
+  ![image](https://github.com/user-attachments/assets/90211496-fe69-47bc-8044-3e95d4cacdc7)
 ## Especificar as Políticas e SLAs de cada serviço.   
   ### Usuário   
   - Usuário precisa de conexão à internet para utilizar o aplicativo  
