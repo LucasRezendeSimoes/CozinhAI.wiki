@@ -189,8 +189,11 @@ Serviço Gerenciar Ingredientes em casa
 ## Elaborar os diagramas de realização de cada serviço.
 ![image](https://github.com/user-attachments/assets/4e0d1219-c642-41f2-99f6-d99fb2b2a6bc)
 
+### Buscar por receitas
 ![image](https://github.com/user-attachments/assets/744c1244-2131-4998-a224-53c57ad34b08)  
+### Obter dados de receitas em sites web
 ![image](https://github.com/user-attachments/assets/8ee4d098-548b-4ae0-a836-b2f3fa1bd363)
+### Gerenciar Lista de compras
 ![image](https://github.com/user-attachments/assets/d9271690-84e8-44e7-87dc-7dfc1a2c72a9)
 
 # Fase de Construção
