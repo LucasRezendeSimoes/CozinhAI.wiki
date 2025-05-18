@@ -202,3 +202,58 @@ Serviço Gerenciar Ingredientes em casa
 <!-- ![image](https://github.com/user-attachments/assets/d9271690-84e8-44e7-87dc-7dfc1a2c72a9)-->
 
 # Fase de Construção
+## Controle de Revisões
+| N° da versão | Data de emissão | Registro de modificações |
+|-|-|-|
+## Estratégia de Teste
+### Tipo de Teste: Teste de Integração 
+|Objetivo do Teste||
+|-|-|
+|Técnica||
+|Critério de Finalização||
+
+### Tipo de Teste: Teste de Contrato
+|Objetivo do Teste||
+|-|-|
+|Técnica||
+|Critério de Finalização||
+
+### Tipo de Teste: Teste End to End
+|Objetivo do Teste||
+|-|-|
+|Técnica||
+|Critério de Finalização||
+
+### Tipo de Teste: Teste Segurança
+|Objetivo do Teste||
+|-|-|
+|Técnica||
+|Critério de Finalização||
+
+## Manutenção de Serviços
+### Serviço: 
+SLA: 
+1. Métrica:
+2. Alerta:
+3. Incidente:
+4. Ações Corretivas:
+
+### Serviço: 
+SLA: 
+1. Métrica:
+2. Alerta:
+3. Incidente:
+4. Ações Corretivas:
+
+### Serviço: 
+SLA: 
+1. Métrica:
+2. Alerta:
+3. Incidente:
+4. Ações Corretivas:
+
+## Monitoração de Atividades de Negócio
+Métrica de Negócio 1:  
+Métrica de Negócio 2:  
+Métrica de Negócio 3:  
+Métrica de Negócio 4:  
