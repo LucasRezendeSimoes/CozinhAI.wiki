@@ -218,7 +218,7 @@ Serviço Gerenciar Ingredientes em casa
 |Técnica||
 |Critério de Finalização||
 
-### Tipo de Teste: Teste End to End
+### Tipo de Teste: Teste End-to-End
 |Objetivo do Teste||
 |-|-|
 |Técnica||
