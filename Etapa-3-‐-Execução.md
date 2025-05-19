@@ -75,28 +75,42 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 
 | Nome | Solicitar categorias |
 |---|---|
-| Dados de entrada |
+| Dados de entrada | Solicitação, lista de categorias |
 | Detalhamento | O usuário acessa o aplicativo e seleciona a função de Procurar receitas<br>O usuário seleciona a opção de categorias possíveis (Exemplo: Mexicana, Vegana, etc)<br>O sistema solicita as categorias possíveis<br>O sistema retorna ao usuário a lista de categorias possíveis para serem selecionadas |
 | Dados de saída | Categorias |
 
 
 | Nome | Solicitar ingredientes |
 |---|---|
-| Dados de entrada |  |
+| Dados de entrada | Solicitação, lista de ingredientes |
 Detalhamento | Após a seleção de categorias, o aplicativo<br>O usuário seleciona a opção de ingredientes possíveis (Exemplo: Frango, ovo, etc)<br>O sistema solicita as ingredientes possíveis<br>O sistema retorna ao usuário a lista de ingredientes possíveis para serem selecionadas |
 | Dados de saída | Ingredientes |
 
 
 | Nome | Solicitar receitas |
-| Dados de entrada | Ingredientes da registrados pelo usuário |
+|---|---|
+| Dados de entrada | Ingredientes já registrados pelo usuário |
 | Detalhamento | O aplicativo envia para a API os parâmetros de busca da receita, categoria, ingredientes e lista de ingredientes registrados pelo usuário<br>A API retorna receitas correspondentes com os parâmetros recebidos, priorizando receitas que contenham ingredientes registrados pelo usuário |
 | Dados de saída | Lista de receitas |
 
 
 | Nome | Selecionar receita |
-| Dados de entrada |  |
+|---|---|
+| Dados de entrada | Solicitação, dados da receita |
 | Detalhamento | O usuário seleciona uma das receitas retornadas pelo aplicativo<br>O aplicativo solicita à API os dados da receita selecionada<br>A API retorna instruções e ingredientes utilizados<br>Aplicativo exibe dados para o usuário |
 | Dados de saída | Dados da receita |
+
+| Nome | Cozinhar |
+|---|---|
+| Dados de entrada | Confirmação |
+| Detalhamento | Após selecionar uma receita, o usuário pode confirmar que a utilizou<br>O aplicativo recebe a confirmação e a lista de ingredientes utilizadas na receita<br>O aplicativo decrementa a quantidade utilizada na receita de cada ingrediente da lista de ingredientes do usuário |
+| Dados de saída |  |
+
+| Nome |  |
+|---|---|
+| Dados de entrada |  |
+| Detalhamento |  |
+| Dados de saída |  |
 
 ### Atualizar Informações
 | Nome | Atualizar Informações |
