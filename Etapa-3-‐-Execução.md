@@ -166,8 +166,7 @@ Detalhamento | Após a seleção de categorias, o aplicativo<br>O usuário selec
 ## Serviços Candidatos  
 ![image](https://github.com/user-attachments/assets/00efa746-e6c5-4f22-9320-16d77be9e427)
 
-## Camadas de Serviços.
-![image](https://github.com/user-attachments/assets/4540e1c2-de77-4a68-9f92-62bdcc9a7bc9)  
+## Camadas de Serviços. 
 ![image](https://github.com/user-attachments/assets/6f619320-0f42-4397-9926-92c0eb1dcf11)
 
 ## Análise de Gaps
