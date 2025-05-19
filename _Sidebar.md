@@ -3,8 +3,3 @@
 * [Etapa 2 - Planejamento](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Etapa-2-%E2%80%90-Planejamento)
 * [Etapa 3 - Execução](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Etapa-3-%E2%80%90-Execu%C3%A7%C3%A3o)
 * [Etapa 4 - Encerramento](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Etapa-4-%E2%80%90-Encerramento)
-* [2 ‐ Plano de Gestão de Configuração de Software ‐ GCS](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/2-%E2%80%90-Plano-de-Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-de-Software-%E2%80%90-GCS)
-* [3 ‐ Planejamento](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/3-%E2%80%90-Planejamento)
-* [Fase de Análise](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Fase-de-An%C3%A1lise)
-* [Fase de Design](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Fase-de-Design)
-* [Fase de Modelagem](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Fase-de-Modelagem)
