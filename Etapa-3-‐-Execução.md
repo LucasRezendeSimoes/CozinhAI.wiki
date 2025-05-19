@@ -88,7 +88,7 @@ Detalhamento | Após a seleção de categorias, o aplicativo<br>O usuário selec
 
 
 | Nome | Solicitar receitas |
-| Dados de entrada | Ingredientes da registrados pelo usuário
+| Dados de entrada | Ingredientes da registrados pelo usuário |
 Detalhamento | O aplicativo envia para a API os parâmetros de busca da receita, categoria, ingredientes e lista de ingredientes registrados pelo usuário<br>A API retorna receitas correspondentes com os parâmetros recebidos, priorizando receitas que contenham ingredientes registrados pelo usuário |
 | Dados de saída | Lista de receitas |
 
