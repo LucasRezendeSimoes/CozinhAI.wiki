@@ -1,0 +1,5 @@
+* [Home](https://github.com/LucasRezendeSimoes/CozinhAI/wiki)
+* [Etapa 1 - Inicio](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Etapa-1-%E2%80%90-Inicio)
+* [Etapa 2 - Planejamento](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Etapa-2-%E2%80%90-Planejamento)
+* [Etapa 3 - Execução](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Etapa-3-%E2%80%90-Execu%C3%A7%C3%A3o)
+* [Etapa 4 - Encerramento](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Etapa-4-%E2%80%90-Encerramento)
