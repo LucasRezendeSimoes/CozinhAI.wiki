@@ -213,3 +213,14 @@ Os componentes práticos do projeto serão organizados em pastas no repositório
 
 ## Regras para o controle de mudanças e de versionamento dos IC's  
 Utiliza as ferramentas já presentes no GitHub para fazer o controle de mudanças e versionamento, onde apenas pessoas autorizadas podem editar arquivos, e são salvas mudanças com data e usuário responsável por estas
+
+### Entregas de Gestão
+- [Histórico Canvas](https://github.com/LucasRezendeSimoes/CozinhAI/tree/main/Iniciar)
+- [Itens de configuração](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/2-%E2%80%90-Plano-de-Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-de-Software-%E2%80%90-GCS) - [Histórico](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/2-%E2%80%90-Plano-de-Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-de-Software-%E2%80%90-GCS/_history)
+- [Escopo, riscos, complexidade, estimativas, cronograma, backlog da sprint e quadro kanban](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/3-%E2%80%90-Planejamento) - [Histórico](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/3-%E2%80%90-Planejamento/_history)
+
+### Entregas de Engenharia
+- [Histórico diagramas de processos As Is, To Be e casos de uso](https://github.com/LucasRezendeSimoes/CozinhAI/tree/main/Planejamento/Versionamento)
+- [Modelos de processos As Is, To Be, casos de uso, regras de negócio e requisitos não funcionais](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Fase-de-Modelagem) - [Histórico](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Fase-de-Modelagem/_history)
+- [Operações candidatas a serviços, serviços candidatos e análise de gaps](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Fase-de-An%C3%A1lise) - [Histórico](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Fase-de-An%C3%A1lise/_history)  
+[4 - etapa de sei lá o q](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Etapa-4-%E2%80%90-Encerramento)
