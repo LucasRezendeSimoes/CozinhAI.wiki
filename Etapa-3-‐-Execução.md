@@ -83,7 +83,7 @@ Slides:  https://docs.google.com/presentation/d/1FPaUhagDgFBj-t-0AWk1-3pKFKLep_h
 | Nome | Solicitar ingredientes |
 |---|---|
 | Dados de entrada | Solicitação, lista de ingredientes |
-Detalhamento | Após a seleção de categorias, o aplicativo<br>O usuário seleciona a opção de ingredientes possíveis (Exemplo: Frango, ovo, etc)<br>O sistema solicita as ingredientes possíveis<br>O sistema retorna ao usuário a lista de ingredientes possíveis para serem selecionadas |
+Detalhamento | Após a seleção de categorias, o aplicativo apresenta a opção de seleção de ingredientes<br>O usuário seleciona a opção de ingredientes possíveis (Exemplo: Frango, ovo, etc)<br>O sistema solicita as ingredientes possíveis<br>O sistema retorna ao usuário a lista de ingredientes possíveis para serem selecionadas |
 | Dados de saída | Ingredientes |
 
 
@@ -104,6 +104,30 @@ Detalhamento | Após a seleção de categorias, o aplicativo<br>O usuário selec
 |---|---|
 | Dados de entrada | Confirmação |
 | Detalhamento | Após selecionar uma receita, o usuário pode confirmar que a utilizou<br>O aplicativo recebe a confirmação e a lista de ingredientes utilizadas na receita<br>O aplicativo decrementa a quantidade utilizada na receita de cada ingrediente da lista de ingredientes do usuário |
+| Dados de saída |  |
+
+| Nome |  |
+|---|---|
+| Dados de entrada |  |
+| Detalhamento |  |
+| Dados de saída |  |
+
+| Nome |  |
+|---|---|
+| Dados de entrada |  |
+| Detalhamento |  |
+| Dados de saída |  |
+
+| Nome |  |
+|---|---|
+| Dados de entrada |  |
+| Detalhamento |  |
+| Dados de saída |  |
+
+| Nome |  |
+|---|---|
+| Dados de entrada |  |
+| Detalhamento |  |
 | Dados de saída |  |
 
 | Nome |  |
