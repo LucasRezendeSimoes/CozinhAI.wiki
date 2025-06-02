@@ -223,4 +223,3 @@ Utiliza as ferramentas já presentes no GitHub para fazer o controle de mudança
 - [Histórico diagramas de processos As Is, To Be e casos de uso](https://github.com/LucasRezendeSimoes/CozinhAI/tree/main/Planejamento/Versionamento)
 - [Modelos de processos As Is, To Be, casos de uso, regras de negócio e requisitos não funcionais](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Fase-de-Modelagem) - [Histórico](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Fase-de-Modelagem/_history)
 - [Operações candidatas a serviços, serviços candidatos e análise de gaps](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Fase-de-An%C3%A1lise) - [Histórico](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Fase-de-An%C3%A1lise/_history)  
-[4 - etapa de sei lá o q](https://github.com/LucasRezendeSimoes/CozinhAI/wiki/Etapa-4-%E2%80%90-Encerramento)
