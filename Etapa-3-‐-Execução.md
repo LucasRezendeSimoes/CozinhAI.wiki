@@ -106,36 +106,6 @@ Detalhamento | Após a seleção de categorias, o aplicativo apresenta a opção
 | Detalhamento | Após selecionar uma receita, o usuário pode confirmar que a utilizou<br>O aplicativo recebe a confirmação e a lista de ingredientes utilizadas na receita<br>O aplicativo decrementa a quantidade utilizada na receita de cada ingrediente da lista de ingredientes do usuário |
 | Dados de saída |  |
 
-| Nome |  |
-|---|---|
-| Dados de entrada |  |
-| Detalhamento |  |
-| Dados de saída |  |
-
-| Nome |  |
-|---|---|
-| Dados de entrada |  |
-| Detalhamento |  |
-| Dados de saída |  |
-
-| Nome |  |
-|---|---|
-| Dados de entrada |  |
-| Detalhamento |  |
-| Dados de saída |  |
-
-| Nome |  |
-|---|---|
-| Dados de entrada |  |
-| Detalhamento |  |
-| Dados de saída |  |
-
-| Nome |  |
-|---|---|
-| Dados de entrada |  |
-| Detalhamento |  |
-| Dados de saída |  |
-
 ### Atualizar Informações
 | Nome | Atualizar Informações |
 | ------------- | ------------- |
